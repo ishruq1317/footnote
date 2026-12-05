@@ -27,6 +27,16 @@ create function pg_temp.act_as(uid text) returns void language sql as $$
   select set_config('role', 'authenticated', true), set_config('request.jwt.claims', json_build_object('sub', uid, 'role', 'authenticated')::text, true)
 $$;
 
+-- Runs a statement as the current role and returns how many rows it touched (RLS hides the rest).
+create function pg_temp.affected(q text) returns int language plpgsql as $$
+declare n int;
+begin
+  execute q;
+  get diagnostics n = row_count;
+  return n;
+end
+$$;
+
 -- ------------------------------------------------------------------ owner of A
 select pg_temp.act_as('11111111-1111-4111-8111-111111111111');
 
@@ -37,8 +47,8 @@ select is((select count(*) from public.org_members('bbbbbbbb-bbbb-4bbb-8bbb-bbbb
 select throws_ok($$insert into public.sites (organisation_id, name, country) values ('bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb', 'Intruder', 'FR')$$, '42501', null, 'cannot add a site to another company');
 select throws_ok($$insert into public.activity_records (organisation_id, site_id, category, quantity, unit, period_start, period_end, quality)
   values ('bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb', 'b1b1b1b1-b1b1-4b1b-8b1b-b1b1b1b1b1b1', 'electricity', 1, 'kWh', '2026-02-01', '2026-02-28', 'measured')$$, '42501', null, 'cannot add records to another company');
-select is((with u as (update public.activity_records set quantity = 0 where id = 'b2b2b2b2-b2b2-4b2b-8b2b-b2b2b2b2b2b2' returning 1) select count(*) from u)::int, 0, 'cannot change another company''s records');
-select is((with d as (delete from public.organisations where id = 'bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb' returning 1) select count(*) from d)::int, 0, 'cannot delete another company');
+select is(pg_temp.affected($$update public.activity_records set quantity = 0 where id = 'b2b2b2b2-b2b2-4b2b-8b2b-b2b2b2b2b2b2'$$), 0, 'cannot change another company''s records');
+select is(pg_temp.affected($$delete from public.organisations where id = 'bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb'$$), 0, 'cannot delete another company');
 select throws_ok($$insert into public.memberships (organisation_id, user_id, role) values ('bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb', '11111111-1111-4111-8111-111111111111', 'owner')$$, '42501', null, 'cannot join another company by inserting a membership');
 
 select lives_ok($$insert into public.activity_records (id, organisation_id, site_id, category, quantity, unit, period_start, period_end, quality)
@@ -64,7 +74,7 @@ select pg_temp.act_as('33333333-3333-4333-8333-333333333333');
 select is((select count(*) from public.activity_records where organisation_id = 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa')::int, 1, 'a viewer can read their company''s records');
 select throws_ok($$insert into public.activity_records (organisation_id, site_id, category, quantity, unit, period_start, period_end, quality)
   values ('aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa', 'a1a1a1a1-a1a1-4a1a-8a1a-a1a1a1a1a1a1', 'electricity', 1, 'kWh', '2026-03-01', '2026-03-31', 'measured')$$, '42501', null, 'a viewer cannot add records');
-select is((with u as (update public.organisations set name = 'Renamed' where id = 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa' returning 1) select count(*) from u)::int, 0, 'a viewer cannot change the company');
+select is(pg_temp.affected($$update public.organisations set name = 'Renamed' where id = 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa'$$), 0, 'a viewer cannot change the company');
 select throws_ok($$insert into public.share_links (organisation_id, report_id, expires_at) values ('aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa', 'a3a3a3a3-a3a3-4a3a-8a3a-a3a3a3a3a3a3', now() + interval '1 day')$$, '42501', null, 'a viewer cannot create share links');
 
 -- ------------------------------------------------------------------ anonymous reader
