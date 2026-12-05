@@ -80,11 +80,14 @@ export function CitedNumber({
           onPointerEnter={(e) => e.pointerType === 'mouse' && hover(true)}
           onPointerLeave={(e) => e.pointerType === 'mouse' && hover(false)}
           onFocus={() => setOpen(true)}
-          aria-label={`${label ? label + ': ' : ''}${fmtTonnes(kg, lang)} ${t('units.tCO2e')}. ${t('cited.open')}`}
         >
-          <span ref={ref}>{display}</span>
+          {/* The name comes from the content, so what is read out matches what is shown (WCAG 2.5.3). */}
+          {label && <span className="sr-only">{label}: </span>}
+          <span ref={ref} aria-hidden="true">{display}</span>
+          <span className="sr-only">{unit === 't' ? fmtTonnes(kg, lang) : fmtKg(kg, lang)}</span>
           <span className="ml-1 text-[0.45em] font-sans font-medium text-muted-foreground">{unitLabel}</span>
-          <sup className="fn-marker ml-0.5">{marker ?? '*'}</sup>
+          <sup className="fn-marker ml-0.5" aria-hidden="true">{marker ?? '*'}</sup>
+          <span className="sr-only">. {t('cited.open')}</span>
         </button>
       </PopoverTrigger>
       <PopoverContent
