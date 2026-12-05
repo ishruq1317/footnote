@@ -1,12 +1,12 @@
 // Screenshots for the landing page and the README, taken from the real app with the demo company.
-// Needs a running build with a backend:  npm run build && npm run preview -- --port 4173
+// Needs a running build with a backend:  npm run build && npm run preview -- --port 4317
 // Then:  npm run screenshots            (BASE_URL=https://… to shoot another deployment)
 // Writes public/screenshots/ (served by the landing page) and docs/screenshots/ (README).
 import { mkdirSync, rmSync, readdirSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { chromium } from '@playwright/test'
 
-const BASE = process.env.BASE_URL ?? 'http://localhost:4173'
+const BASE = process.env.BASE_URL ?? 'http://localhost:4317'
 const PUB = 'public/screenshots'
 const DOCS = 'docs/screenshots'
 mkdirSync(PUB, { recursive: true })
@@ -74,6 +74,7 @@ await settle(page)
 const box = await page.locator('article.report').boundingBox()
 for (let i = 0; i < 4; i++) {
   const y = box.y + i * 1123
+  if (y >= box.y + box.height) throw new Error(`The sample report has only ${i} pages; the landing page shows 4.`)
   await page.screenshot({ path: `${PUB}/report-${i + 1}.png`, fullPage: true, clip: { x: box.x, y, width: 794, height: Math.min(1123, box.y + box.height - y) } })
 }
 await page.context().close()
@@ -103,7 +104,7 @@ await g.context().close()
 await browser.close()
 
 try {
-  execFileSync('python', ['-I', '-c', `
+  execFileSync(process.platform === 'win32' ? 'python' : 'python3', ['-I', '-c', `
 import sys, glob
 from PIL import Image
 files = sorted(glob.glob(sys.argv[1] + '/*.png'))

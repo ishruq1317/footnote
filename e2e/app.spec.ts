@@ -119,7 +119,7 @@ test('a shared report is frozen, readable without an account, and can be revoked
 test('sign out and back in', async ({ page }) => {
   await signIn(page)
   await page.getByRole('button', { name: 'Sign out' }).first().click()
-  await expect(page).toHaveURL(/\/en(\/login)?$/)
+  await expect(page).toHaveURL(/\/en$/)
   await signIn(page)
 })
 

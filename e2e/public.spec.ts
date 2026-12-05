@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test, type Page } from '@playwright/test'
 
-const sameOrigin = (url: string) => url.startsWith('http://localhost:4173') || url.startsWith('data:') || url.startsWith('blob:')
+const sameOrigin = (url: string) => url.startsWith('http://localhost:4317') || url.startsWith('data:') || url.startsWith('blob:')
 const supabase = process.env.VITE_SUPABASE_URL ?? ''
 
 /** Every request the page makes, to prove nothing optional or third-party loads before consent. */

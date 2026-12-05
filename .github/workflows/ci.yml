@@ -54,6 +54,22 @@ jobs:
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test
+      # The landing page and README screenshots come from this demo; download the artifact and commit it.
+      - name: Screenshots of the demo company
+        if: github.ref == 'refs/heads/main'
+        run: |
+          sudo apt-get install -y -qq python3-pil > /dev/null
+          npx vite preview --port 4317 --strictPort &
+          for i in $(seq 30); do curl -sf http://localhost:4317 > /dev/null && break; sleep 1; done
+          npm run screenshots
+      - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main'
+        with:
+          name: screenshots
+          path: |
+            public/screenshots
+            docs/screenshots
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         if: failure()
         with:

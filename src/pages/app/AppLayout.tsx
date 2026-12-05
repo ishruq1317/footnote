@@ -144,9 +144,10 @@ export function AppLayout() {
   const onOnboarding = location.pathname.endsWith('/onboarding')
   if (!error && !org && !onOnboarding) return <Navigate to={`/${lng}/app/onboarding`} replace />
 
+  // Leave the guarded routes first, or the guard races us to /login?next=…
   const signOut = async () => {
-    await supabase.auth.signOut()
     navigate(`/${lng}`, { replace: true })
+    await supabase.auth.signOut()
   }
 
   const sidebar = (
