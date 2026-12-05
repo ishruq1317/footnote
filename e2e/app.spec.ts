@@ -15,8 +15,9 @@ const email = `e2e-${Date.now()}@example.com`
 const password = 'correct horse battery staple'
 
 async function rejectConsent(page: Page) {
+  // The banner loads lazily: wait for it, but a context that already chose sees none.
   const reject = page.getByRole('button', { name: 'Reject all' })
-  if (await reject.isVisible().catch(() => false)) await reject.click()
+  if (await reject.waitFor({ timeout: 5_000 }).then(() => true, () => false)) await reject.click()
 }
 
 async function signIn(page: Page) {
