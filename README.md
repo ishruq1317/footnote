@@ -4,7 +4,7 @@
 
 **Carbon accounting for small companies, where every number cites its source.**
 
-[![Live demo](https://img.shields.io/badge/live%20demo-open-1F5C4D)]({{LIVE_URL}})
+[![Live demo](https://img.shields.io/badge/live%20demo-open-1F5C4D)](https://footnote-orpin.vercel.app)
 [![CI](https://github.com/ishruq1317/footnote/actions/workflows/ci.yml/badge.svg)](https://github.com/ishruq1317/footnote/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-C98A1B)](LICENSE)
 ![React 19](https://img.shields.io/badge/React-19-1B1B18?logo=react)
@@ -20,7 +20,7 @@
 
 ## Try it
 
-- **Live site:** {{LIVE_URL}}
+- **Live site:** https://footnote-orpin.vercel.app
 - **Demo:** press **Open the demo** on the home page. You get a private copy of a fictional company (Brightwater Print & Pack GmbH, labelled as demo everywhere) without creating an account. Each copy is deleted after 24 hours.
 - **A shared report:** in the demo, open **Reports**, choose a language and press **Create share link**. The link opens a frozen, read-only copy that anyone can view until it expires or you revoke it.
 

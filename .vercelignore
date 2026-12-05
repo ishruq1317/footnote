@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.cache
+dist
+node_modules
+test-results
+playwright-report
+supabase/.temp
+supabase/.branches
