@@ -81,7 +81,7 @@ export function Import() {
       />
       <ol className="mt-8 space-y-10">
         <li>
-          <h2 className="text-2xl">1. {t('app.import.step1')}</h2>
+          <h2 className="text-2xl">{t('app.import.step1')}</h2>
           <p className="mt-1 text-sm text-muted-foreground">{t('app.import.step1Hint', { sites: sites.map((s) => s.name).join(', ') })}</p>
           <Field id="csv" label={t('app.import.file')} error={fileError} className="mt-3 max-w-md">
             <Input id="csv" type="file" accept=".csv,text/csv" className="h-11 md:h-9" onChange={(e) => onFile(e.target.files?.[0])} aria-invalid={!!fileError} />
@@ -96,7 +96,7 @@ export function Import() {
 
         {parsed && (
           <li>
-            <h2 className="text-2xl">2. {t('app.import.step2')}</h2>
+            <h2 className="text-2xl">{t('app.import.step2')}</h2>
             <p className="mt-1 text-sm text-muted-foreground">{t('app.import.step2Hint', { file: fileName, count: parsed.rows.length })}</p>
             <div className="mt-4 grid gap-4 sm:grid-cols-3">
               {FIELDS.map((f) => (
@@ -122,7 +122,7 @@ export function Import() {
 
         {validation && (
           <li>
-            <h2 className="text-2xl">3. {t('app.import.step3')}</h2>
+            <h2 className="text-2xl">{t('app.import.step3')}</h2>
             <p className="mt-2 text-sm" aria-live="polite">
               <strong>{t('app.import.ready', { count: validation.valid.length })}</strong> · {t('app.import.errors', { count: validation.errors.length })} · {t('app.import.duplicates', { count: validation.duplicates.length })}
             </p>

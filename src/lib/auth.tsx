@@ -10,26 +10,54 @@ interface AuthState {
 
 const AuthContext = createContext<AuthState>({ session: null, user: null, loading: true })
 
+// Routes that need to know who is signed in before they render.
+const AUTH_ROUTE = /^\/[a-z]{2}\/(app|login|signup|invite|reset-password|verify-email|forgot-password)(\/|$)/
+const hasStoredSession = () => {
+  try {
+    return Object.keys(localStorage).some((k) => k.startsWith('sb-') && k.endsWith('-auth-token'))
+  } catch {
+    return false
+  }
+}
+
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const [state, setState] = useState<AuthState>({ session: null, user: null, loading: true })
+  const { pathname, search, hash } = useLocation()
+  const needed = AUTH_ROUTE.test(pathname) || /[?&]code=|access_token=/.test(search + hash) || hasStoredSession()
+  const [idle, setIdle] = useState(false)
+  const [auth, setAuth] = useState<{ session: Session | null; ready: boolean }>({ session: null, ready: false })
+  const start = needed || idle
+
+  // A signed-out visitor on a public page has no session to restore: load the client when the
+  // browser is idle, so it does not compete with the first render.
   useEffect(() => {
-    // The client is loaded on demand so public pages do not pay for it up front.
+    if (start) return
+    const ric = window.requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 2000))
+    const cancel = window.cancelIdleCallback ?? window.clearTimeout
+    const id = ric(() => setIdle(true), { timeout: 5000 })
+    return () => cancel(id)
+  }, [start])
+
+  useEffect(() => {
+    if (!start) return
     let unsubscribe = () => {}
     let live = true
     void import('./supabase')
       .then(async ({ supabase }) => {
         if (!live) return
-        const { data } = supabase.auth.onAuthStateChange((_event, session) => setState({ session, user: session?.user ?? null, loading: false }))
+        const { data } = supabase.auth.onAuthStateChange((_event, session) => setAuth({ session, ready: true }))
         unsubscribe = () => data.subscription.unsubscribe()
         const { data: s } = await supabase.auth.getSession()
-        if (live) setState({ session: s.session, user: s.session?.user ?? null, loading: false })
+        if (live) setAuth({ session: s.session, ready: true })
       })
-      .catch(() => live && setState({ session: null, user: null, loading: false }))
+      .catch(() => live && setAuth({ session: null, ready: true }))
     return () => {
       live = false
       unsubscribe()
     }
-  }, [])
+  }, [start])
+
+  // Until the client has answered, a route that needs the session waits; a public page does not.
+  const state: AuthState = { session: auth.session, user: auth.session?.user ?? null, loading: !auth.ready && needed }
   return <AuthContext.Provider value={state}>{children}</AuthContext.Provider>
 }
 

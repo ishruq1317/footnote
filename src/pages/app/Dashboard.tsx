@@ -129,9 +129,11 @@ export function Dashboard() {
             const kg = now.byScope[s].reduce((sum, r) => sum + r.kg, 0)
             return (
               <div key={s} className="border-t-2 pt-3" style={{ borderColor: `var(--scope-${s})` }}>
-                <p className="flex items-center gap-2 text-sm">
-                  <span className={cn('size-2.5 rounded-sm', SCOPE_BG[s])} aria-hidden="true" />
-                  {t(`scopes.${s}`)} <span className="text-muted-foreground">· {t(`scopes.desc${s}`)}</span>
+                <p className="flex items-start gap-2 text-sm">
+                  <span className={cn('mt-[5px] size-2.5 shrink-0 rounded-sm', SCOPE_BG[s])} aria-hidden="true" />
+                  <span>
+                    {t(`scopes.${s}`)} <span className="text-muted-foreground">· {t(`scopes.desc${s}`)}</span>
+                  </span>
                 </p>
                 <CitedNumber kg={kg} trail={trail(now.byScope[s])} marker={5 + i} className="font-serif text-4xl" label={t(`scopes.${s}`)} />
                 <p className="text-xs text-muted-foreground">{now.total ? fmtPercent(kg / now.total, lang) : '—'} {t('app.dashboard.ofTotal')}</p>

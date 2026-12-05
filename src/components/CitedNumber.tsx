@@ -91,7 +91,7 @@ export function CitedNumber({
         </button>
       </PopoverTrigger>
       <PopoverContent
-        className="w-[min(28rem,calc(100vw-2rem))] text-sm"
+        className="max-h-[var(--radix-popover-content-available-height)] w-[min(28rem,calc(100vw-2rem))] overflow-y-auto text-sm"
         onPointerEnter={() => hover(true)}
         onPointerLeave={() => hover(false)}
         onOpenAutoFocus={(e) => e.preventDefault()}

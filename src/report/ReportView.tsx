@@ -36,7 +36,7 @@ function Marks({ f, t }: { f: Figure; t: TFunction }) {
   if (!f.notes.length) return null
   const text = ranges(f.notes)
   return (
-    <sup className="ml-0.5 font-sans text-[0.6em] font-semibold">
+    <sup className="ml-0.5 font-sans text-[min(0.6em,1rem)] font-semibold">
       <a href={`#fn-${f.notes[0]}`} className="text-ochre-text no-underline hover:underline" aria-label={t('report.seeNotes', { notes: text })}>
         {text}
       </a>
