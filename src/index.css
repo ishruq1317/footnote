@@ -1,0 +1,238 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource/instrument-serif/latin-400.css";
+@import "@fontsource/instrument-serif/latin-ext-400.css";
+@import "@fontsource/instrument-serif/latin-400-italic.css";
+@import "@fontsource-variable/instrument-sans/wght.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: 'Instrument Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+  --font-heading: var(--font-serif);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-pine: var(--pine);
+  --color-ochre: var(--ochre);
+  --color-ochre-text: var(--ochre-text);
+  --color-stone: var(--stone);
+  --color-rule: var(--rule);
+  --color-scope-1: var(--scope-1);
+  --color-scope-2: var(--scope-2);
+  --color-scope-3: var(--scope-3);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+/* Brand palette. Every text/background pair was checked against WCAG AA:
+   ink/paper 16.2, stone/paper 5.1, pine/paper 7.3, ochre-text/paper 4.9.
+   Ochre #C98A1B (2.75 on paper) is decorative only; text uses --ochre-text.
+   Scope colours passed the dataviz validator (CVD, print lightness, 3:1 on surface). */
+:root {
+  --paper: #faf7f2;
+  --ink: #1b1b18;
+  --pine: #1f5c4d;
+  --ochre: #c98a1b;
+  --ochre-text: #946200;
+  --stone: #6b6a63;
+  --rule: #e4dfd5;
+  --scope-1: #00806a;
+  --scope-2: #b8700a;
+  --scope-3: #6e5bd0;
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: #fffdf9;
+  --card-foreground: var(--ink);
+  --popover: #fffdf9;
+  --popover-foreground: var(--ink);
+  --primary: var(--pine);
+  --primary-foreground: var(--paper);
+  --secondary: #f1ece3;
+  --secondary-foreground: var(--ink);
+  --muted: #f1ece3;
+  --muted-foreground: var(--stone);
+  --accent: #f1ece3;
+  --accent-foreground: var(--ink);
+  --destructive: #b42318;
+  --border: var(--rule);
+  --input: #cfc8bb;
+  --ring: var(--pine);
+  --radius: 0.375rem;
+}
+
+.dark {
+  --paper: #161614;
+  --ink: #ece7dd;
+  --pine: #6fc3a8;
+  --ochre: #e0a94a;
+  --ochre-text: #e0a94a;
+  --stone: #a3a096;
+  --rule: #2e2d29;
+  --scope-1: #00806a;
+  --scope-2: #b8700a;
+  --scope-3: #6e5bd0;
+
+  --card: #1d1d1a;
+  --popover: #1d1d1a;
+  --primary-foreground: #161614;
+  --secondary: #24231f;
+  --muted: #24231f;
+  --accent: #2a2925;
+  --destructive: #f97066;
+  --input: #4a4842;
+}
+
+/* A report is a paper document: always the light palette, whatever the app theme. */
+.dark .report {
+  color-scheme: light;
+  --paper: #faf7f2;
+  --ink: #1b1b18;
+  --pine: #1f5c4d;
+  --ochre: #c98a1b;
+  --ochre-text: #946200;
+  --stone: #6b6a63;
+  --rule: #e4dfd5;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-serif font-normal tracking-tight;
+  }
+  table, .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+}
+
+/* Footnote marker: the recurring motif. */
+.fn-marker {
+  @apply text-ochre-text align-super text-[0.6em] font-sans font-semibold leading-none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Reports always print light, on A4, with page numbers. */
+@page {
+  size: A4;
+  margin: 18mm 16mm 20mm;
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    font: 9pt 'Instrument Sans Variable', sans-serif;
+    color: #6b6a63;
+  }
+}
+
+@media print {
+  :root, .dark {
+    --paper: #ffffff;
+    --background: #ffffff;
+    --ink: #1b1b18;
+    --foreground: #1b1b18;
+    --stone: #55544e;
+    --muted-foreground: #55544e;
+    --rule: #d9d3c7;
+    --border: #d9d3c7;
+    --ochre-text: #7a5200;
+    --pine: #1f5c4d;
+  }
+  .no-print, #cc-main {
+    display: none !important;
+  }
+  .print-break {
+    break-before: page;
+  }
+  .avoid-break {
+    break-inside: avoid;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+/* Consent banner in the brand. All three choices share one style: none is nudged. */
+:root #cc-main {
+  --cc-font-family: inherit;
+  --cc-bg: var(--paper);
+  --cc-primary-color: var(--ink);
+  --cc-secondary-color: var(--stone);
+  --cc-link-color: var(--pine);
+  --cc-separator-border-color: var(--rule);
+  --cc-modal-border-radius: 0.5rem;
+  --cc-btn-border-radius: 0.375rem;
+  --cc-btn-primary-bg: var(--pine);
+  --cc-btn-primary-color: var(--paper);
+  --cc-btn-primary-border-color: var(--pine);
+  --cc-btn-primary-hover-bg: var(--ink);
+  --cc-btn-primary-hover-color: var(--paper);
+  --cc-btn-primary-hover-border-color: var(--ink);
+  --cc-btn-secondary-bg: var(--pine);
+  --cc-btn-secondary-color: var(--paper);
+  --cc-btn-secondary-border-color: var(--pine);
+  --cc-btn-secondary-hover-bg: var(--ink);
+  --cc-btn-secondary-hover-color: var(--paper);
+  --cc-btn-secondary-hover-border-color: var(--ink);
+  --cc-toggle-on-bg: var(--pine);
+  --cc-toggle-off-bg: var(--stone);
+  --cc-toggle-readonly-bg: var(--rule);
+  --cc-cookie-category-block-bg: var(--secondary);
+  --cc-cookie-category-block-border: var(--rule);
+  --cc-cookie-category-block-hover-bg: var(--accent);
+  --cc-cookie-category-expanded-block-bg: var(--secondary);
+  --cc-overlay-bg: rgb(0 0 0 / 0.5);
+  --cc-footer-bg: var(--paper);
+  --cc-footer-color: var(--stone);
+  --cc-footer-border-color: var(--rule);
+}
+:root #cc-main .cm__btn,
+:root #cc-main .pm__btn {
+  min-height: 44px;
+}
+#cc-main select {
+  min-height: 32px;
+  border: 1px solid var(--input);
+  border-radius: 0.25rem;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 0 0.25rem;
+}
