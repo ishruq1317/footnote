@@ -1,0 +1,1068 @@
+{
+  "nav": {
+    "main": "Principale",
+    "menu": "Menu",
+    "how": "Come funziona",
+    "pricing": "Prezzi",
+    "faq": "FAQ",
+    "signIn": "Accedi",
+    "start": "Inizia gratis",
+    "openApp": "Apri l'app"
+  },
+  "footer": {
+    "label": "Piè di pagina del sito",
+    "privacy": "Privacy",
+    "terms": "Termini",
+    "imprint": "Note legali",
+    "cookieSettings": "Impostazioni cookie",
+    "cookiePolicy": "Cookie policy"
+  },
+  "common": {
+    "all": "Tutti",
+    "cancel": "Annulla",
+    "close": "Chiudi",
+    "delete": "Elimina",
+    "done": "Fatto",
+    "todo": "Da fare",
+    "language": "Lingua",
+    "loading": "Caricamento…",
+    "next": "Avanti",
+    "previous": "Indietro",
+    "pageOf": "Pagina {{n}} di {{total}}",
+    "save": "Salva",
+    "saved": "Salvato",
+    "undo": "Annulla modifica"
+  },
+  "hero": {
+    "figureLabel": "Esempio di impronta di carbonio",
+    "figureCaption": "Esempio: 48.200 kWh di gas e 36.500 kWh di elettricità in un ufficio nel Regno Unito nel 2026. Passa il mouse, tocca il numero o portaci il focus per vedere come è stato calcolato."
+  },
+  "landing": {
+    "metaTitle": "Contabilità del carbonio in cui ogni numero cita la sua fonte",
+    "eyebrow": "Contabilità del carbonio per le piccole imprese",
+    "title": "Ogni numero cita la sua fonte.",
+    "lead": "Footnote trasforma bollette energetiche, viaggi e spostamenti casa-lavoro in un'impronta di carbonio che puoi difendere. Ogni cifra si apre e mostra il calcolo: quantità × fattore = risultato, con fonte, anno e versione.",
+    "ctaSignup": "Crea un account gratuito",
+    "ctaDemo": "Esplora la demo",
+    "why": {
+      "title": "Perché le note a piè di pagina",
+      "copied": {
+        "title": "I numeri vengono copiati",
+        "body": "Un'impronta di carbonio finisce in gare d'appalto, bilanci annuali e questionari dei clienti. Chi la legge deve poter verificare da dove viene."
+      },
+      "trail": {
+        "title": "La traccia resta collegata",
+        "body": "Ogni risultato conserva il dato da cui deriva e l'esatta versione del fattore usato. Se modifichi un dato, lo storico mostra chi ha cambiato cosa e quando."
+      },
+      "reproduce": {
+        "title": "Chiunque può riprodurlo",
+        "body": "I fattori provengono da dataset pubblicati e con licenza, mai digitati a memoria. Il calcolo è una semplice moltiplicazione, quindi un revisore può rifarlo con una calcolatrice."
+      }
+    },
+    "how": {
+      "title": "Come funziona",
+      "add": {
+        "title": "Inserisci i tuoi consumi",
+        "body": "Digita una bolletta o importa un foglio di calcolo: elettricità, riscaldamento, veicoli, viaggi di lavoro, notti in hotel e spostamenti casa-lavoro."
+      },
+      "see": {
+        "title": "Scopri da dove vengono i numeri",
+        "body": "La dashboard suddivide l'impronta per scope, categoria, sede e mese, e mostra quali mesi mancano ancora."
+      },
+      "send": {
+        "title": "Invia un report che puoi difendere",
+        "body": "Crea un report in una delle sei lingue, con note a piè di pagina e fonti. Stampalo o condividi un link di sola lettura, congelato e con scadenza."
+      }
+    },
+    "features": {
+      "title": "Cosa include",
+      "cited": {
+        "title": "Numeri citati",
+        "body": "Passa il mouse, tocca o porta il focus su una cifra per aprirne il calcolo e raggiungere il fattore o i dati che la compongono.",
+        "alt": "Un totale con il calcolo aperto: quantità per fattore uguale risultato, con fonte e versione."
+      },
+      "entry": {
+        "title": "Inserimento rapido",
+        "body": "Un unico modulo per ogni categoria, con anteprima in tempo reale del risultato e del fattore che verrà usato.",
+        "alt": "Il modulo di inserimento con l'anteprima in tempo reale delle emissioni calcolate."
+      },
+      "import": {
+        "title": "Importazione CSV",
+        "body": "Associa le colonne, controlla le righe in anteprima, vedi gli errori per numero di riga e salta i duplicati.",
+        "alt": "L'anteprima dell'importazione con l'elenco delle righe e gli errori per numero di riga."
+      },
+      "dashboard": {
+        "title": "Dashboard",
+        "body": "Confronto anno su anno, per scope, categoria e sede, andamento mensile, indicatori di intensità e una griglia di completezza.",
+        "alt": "La dashboard con i totali, un grafico mensile impilato per scope e una griglia di completezza."
+      },
+      "targets": {
+        "title": "Obiettivi e piano",
+        "body": "Imposta un obiettivo di riduzione, vedi il percorso lineare per raggiungerlo e tieni traccia delle azioni che dovrebbero portarti lì.",
+        "alt": "Un grafico dell'obiettivo con il percorso lineare, gli anni effettivi e la proiezione."
+      },
+      "report": {
+        "title": "Report",
+        "body": "Impaginazione di stampa A4 con note a piè di pagina numerate ed elenco delle fonti, in una lingua indipendente da quella dell'interfaccia.",
+        "alt": "Una pagina di report stampata con i numeri delle note accanto a ogni cifra."
+      }
+    },
+    "sample": {
+      "title": "Un report di esempio",
+      "body": "Quattro pagine di un report creato con i dati generati dell'azienda demo. L'azienda e i suoi numeri sono fittizi.",
+      "prev": "Pagina precedente",
+      "next": "Pagina successiva",
+      "page": "Pagina {{n}} di {{total}}",
+      "pageAlt": "Report di esempio, pagina {{n}} di {{total}}"
+    },
+    "final": {
+      "title": "Prova prima con dati dall'aspetto reale",
+      "body": "La demo apre una copia privata di un'azienda fittizia. Cambia quello che vuoi: viene eliminata dopo 24 ore."
+    }
+  },
+  "pricing": {
+    "title": "Prezzi",
+    "example": "Prezzi di esempio a scopo illustrativo. Footnote non offre ancora piani a pagamento.",
+    "perYear": "all'anno",
+    "sites_one": "{{count}} sede",
+    "sites_many": "Fino a {{count}} sedi",
+    "sites_other": "Fino a {{count}} sedi",
+    "cta": "Inizia gratis",
+    "plans": {
+      "single": {
+        "name": "Sede singola",
+        "features": [
+          "Tutte le categorie e la libreria completa dei fattori",
+          "Report in sei lingue",
+          "Link di condivisione ed esportazioni CSV",
+          "Fino a 3 membri del team"
+        ]
+      },
+      "growing": {
+        "name": "In crescita",
+        "features": [
+          "Tutto ciò che è incluso in Sede singola",
+          "Versioni dei fattori specifiche per l'azienda",
+          "Fino a 10 membri del team",
+          "Obiettivi e piano di riduzione"
+        ]
+      },
+      "multi": {
+        "name": "Multisede",
+        "features": [
+          "Tutto ciò che è incluso in In crescita",
+          "Membri del team illimitati",
+          "Report per singola sede",
+          "Assistenza prioritaria"
+        ]
+      }
+    }
+  },
+  "faq": {
+    "title": "Domande e risposte",
+    "items": {
+      "what": {
+        "q": "Cosa misura Footnote?",
+        "a": "Scope 1 (combustibili che bruci e veicoli aziendali), Scope 2 (elettricità e teleriscaldamento) e le parti dello Scope 3 che la maggior parte delle piccole imprese riesce a misurare: viaggi di lavoro, notti in hotel e spostamenti casa-lavoro dei dipendenti. Segue la struttura degli scope del GHG Protocol."
+      },
+      "factors": {
+        "q": "Da dove arrivano i fattori di emissione?",
+        "a": "Da dataset pubblicati, importati con uno script e mai digitati a mano: i UK Government GHG Conversion Factors for Company Reporting (DESNZ, Open Government Licence v3.0) e, per l'elettricità nei paesi UE, in Norvegia, Svizzera e Islanda, i dati annuali sull'elettricità di Ember (CC BY 4.0). Ogni riga di fattore riporta fonte, anno, licenza e versione."
+      },
+      "claims": {
+        "q": "Footnote è certificato?",
+        "a": "No. Footnote non è certificato da nessuno e non rende il tuo report conforme ad alcuna legge o standard. Segue la struttura degli scope del GHG Protocol e mostra i suoi calcoli, così che tu, i tuoi clienti o un revisore possiate verificare ogni cifra."
+      },
+      "methods": {
+        "q": "Perché ci sono due valori per l'elettricità?",
+        "a": "Lo Scope 2 si riporta in due modi. Il metodo basato sulla localizzazione (location-based) usa il fattore medio della rete nel luogo in cui è stata consumata l'elettricità. Il metodo market-based usa il fattore del contratto con il tuo fornitore; se non ne hai inserito uno, Footnote ripiega sulla media della rete e lo indica nella nota."
+      },
+      "check": {
+        "q": "Come posso verificare un numero?",
+        "a": "Passaci il mouse, toccalo o portaci il focus. Si apre il calcolo: quantità × fattore = risultato, con fonte, anno e versione. Da lì puoi aprire il fattore o i dati che compongono la cifra."
+      },
+      "data": {
+        "q": "Dove sono archiviati i miei dati?",
+        "a": "In un database Postgres nell'UE, con sicurezza a livello di riga, così ogni azienda vede solo i propri dati. I file di prova sono archiviati in modo privato e sono raggiungibili solo tramite link firmati di breve durata."
+      },
+      "export": {
+        "q": "Posso portare via i miei dati?",
+        "a": "Sì. Esporta attività e risultati in CSV in qualsiasi momento, oppure scarica tutto ciò che riguarda il tuo account in JSON dalle Impostazioni. Da lì puoi anche eliminare il tuo account."
+      },
+      "demo": {
+        "q": "Cos'è la demo?",
+        "a": "Una copia privata di un'azienda fittizia con dati generati, creata apposta per te quando la apri. Nulla di ciò che modifichi arriva ad altri e la copia viene eliminata dopo 24 ore."
+      }
+    }
+  },
+  "errors": {
+    "title": "Qualcosa è andato storto",
+    "oops": "Impossibile mostrare questa pagina",
+    "body": "Un errore imprevisto ha bloccato questa pagina. Di solito basta ricaricare. Nulla di ciò che hai salvato è andato perso.",
+    "reload": "Ricarica",
+    "home": "Vai alla home page",
+    "notFoundTitle": "Pagina non trovata",
+    "notFoundBody": "L'indirizzo potrebbe contenere un errore di battitura, oppure la pagina è stata spostata.",
+    "generic": "Qualcosa è andato storto. Riprova.",
+    "load": "Non è stato possibile caricare i tuoi dati. Controlla la connessione e ricarica la pagina.",
+    "save": "Non è stato possibile salvare. Controlla la connessione e riprova."
+  },
+  "legal": {
+    "templateNotice": "Modello in attesa di revisione legale. Il testo tra [PARENTESI QUADRE] deve essere completato dal gestore prima che il sito venga usato con clienti reali.",
+    "privacy": {
+      "title": "Informativa sulla privacy",
+      "updated": "Ultimo aggiornamento: [DATE]",
+      "sections": [
+        {
+          "h": "Chi è responsabile",
+          "p": [
+            "Il titolare del trattamento per questo sito web e per l'applicazione Footnote è [COMPANY NAME], [ADDRESS], [EMAIL]. [Se richiesto: il nostro responsabile della protezione dei dati è raggiungibile all'indirizzo [DPO EMAIL].]"
+          ]
+        },
+        {
+          "h": "Cosa trattiamo",
+          "p": [
+            "Dati dell'account: il tuo indirizzo email, una password sotto forma di hash, e la data e l'ora della registrazione e dell'ultimo accesso.",
+            "Dati aziendali che inserisci: nome dell'azienda, paese, numero di dipendenti, fatturato, sedi, registrazioni delle attività (come consumi energetici o viaggi), obiettivi, azioni e report.",
+            "File di prova che carichi, come le bollette, archiviati in modo privato.",
+            "Una traccia di controllo delle modifiche alle registrazioni delle attività e ai fattori di emissione, che indica quale account ha effettuato ogni modifica.",
+            "Dati tecnici necessari per erogare il sito, come l'indirizzo IP e il tipo di browser nei log del server conservati dai nostri fornitori di hosting."
+          ]
+        },
+        {
+          "h": "Perché, e su quale base giuridica",
+          "p": [
+            "Per fornire il servizio a cui ti sei registrato (art. 6, par. 1, lett. b GDPR).",
+            "Per mantenere sicuro il servizio e conservare una traccia di controllo delle modifiche (art. 6, par. 1, lett. f GDPR, il nostro legittimo interesse a un servizio affidabile e tracciabile).",
+            "Analisi statistiche facoltative solo con il tuo consenso (art. 6, par. 1, lett. a GDPR). Puoi revocare il consenso in qualsiasi momento tramite \"Impostazioni cookie\" nel piè di pagina."
+          ]
+        },
+        {
+          "h": "Responsabili del trattamento",
+          "p": [
+            "Database, autenticazione e archiviazione dei file: Supabase, in una regione UE ([REGION]). [Aggiungere l'entità contrattuale di Supabase e l'accordo sul trattamento dei dati.]",
+            "Hosting del sito web: Vercel Inc. [Descrivere i dati trasferiti, le garanzie per i trasferimenti al di fuori dell'UE e l'accordo sul trattamento dei dati.]",
+            "I font sono serviti dal nostro dominio. Il sito non effettua richieste a Google Fonts.",
+            "[Se attivato: Plausible Analytics (UE), solo dopo il consenso; non imposta cookie.]"
+          ]
+        },
+        {
+          "h": "Per quanto tempo conserviamo i dati",
+          "p": [
+            "Dati dell'account e dell'azienda: fino a quando elimini il tuo account o l'azienda.",
+            "Ambienti demo e account demo anonimi: eliminati automaticamente dopo 24 ore.",
+            "La tua scelta sul consenso: 6 mesi, poi te lo chiediamo di nuovo.",
+            "[Log del server: secondo quanto stabilito dai fornitori di hosting; aggiungere i loro periodi di conservazione.]"
+          ]
+        },
+        {
+          "h": "I tuoi diritti",
+          "p": [
+            "Puoi accedere ai tuoi dati, correggerli, esportarli ed eliminarli. Esportazione ed eliminazione sono disponibili direttamente nelle Impostazioni.",
+            "Puoi opporti al trattamento basato sul legittimo interesse e revocare il consenso in qualsiasi momento.",
+            "Puoi presentare reclamo a un'autorità di controllo per la protezione dei dati, ad esempio [AUTHORITY NAME AND ADDRESS]."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termini di utilizzo",
+      "updated": "Ultimo aggiornamento: [DATE]",
+      "sections": [
+        {
+          "h": "Chi siamo",
+          "p": [
+            "Questi termini disciplinano l'uso di Footnote, gestito da [COMPANY NAME], [ADDRESS] (\"noi\")."
+          ]
+        },
+        {
+          "h": "Il servizio",
+          "p": [
+            "Footnote ti aiuta a calcolare un'impronta di carbonio a partire dai dati che inserisci, usando fattori di emissione pubblicati. Segue la struttura degli scope del GHG Protocol.",
+            "Footnote non è certificato da alcun ente e il suo utilizzo non rende un report conforme ad alcuna legge, regolamento o standard. Sei responsabile dei dati che inserisci e di come usi i risultati."
+          ]
+        },
+        {
+          "h": "Il tuo account",
+          "p": [
+            "Custodisci con cura la tua password. Sei responsabile delle attività svolte con il tuo account.",
+            "I proprietari dell'azienda decidono chi può vedere e modificare i dati della loro azienda."
+          ]
+        },
+        {
+          "h": "Uso consentito",
+          "p": [
+            "Non usare il servizio per violare la legge, caricare malware o cercare di accedere ai dati di altre aziende."
+          ]
+        },
+        {
+          "h": "Licenze dei fattori di emissione",
+          "p": [
+            "I fattori sono riprodotti secondo le rispettive licenze, indicate accanto a ciascun fattore: la Open Government Licence v3.0 per i fattori di conversione del governo del Regno Unito e CC BY 4.0 per i dati di Ember."
+          ]
+        },
+        {
+          "h": "Responsabilità",
+          "p": [
+            "[Clausola di limitazione di responsabilità, da redigere secondo la legge applicabile.]"
+          ]
+        },
+        {
+          "h": "Modifiche e cessazione",
+          "p": [
+            "[Come vengono comunicate le modifiche a questi termini, periodi di preavviso e cosa succede ai dati quando un account viene chiuso.]"
+          ]
+        },
+        {
+          "h": "Legge applicabile",
+          "p": [
+            "[Legge applicabile e foro competente.]"
+          ]
+        }
+      ]
+    },
+    "imprint": {
+      "title": "Note legali",
+      "updated": "Ultimo aggiornamento: [DATE]",
+      "sections": [
+        {
+          "h": "Gestore",
+          "p": [
+            "[COMPANY NAME]",
+            "[STREET AND NUMBER]",
+            "[POSTCODE AND CITY], [COUNTRY]"
+          ]
+        },
+        {
+          "h": "Contatti",
+          "p": [
+            "Email: [EMAIL]",
+            "[Telefono: [PHONE]]"
+          ]
+        },
+        {
+          "h": "Registrazione",
+          "p": [
+            "[Registro delle imprese e numero di iscrizione]",
+            "[Partita IVA]",
+            "Rappresentata da: [NAME OF LEGAL REPRESENTATIVE]"
+          ]
+        },
+        {
+          "h": "Responsabile dei contenuti",
+          "p": [
+            "[NAME, ADDRESS]"
+          ]
+        }
+      ]
+    }
+  },
+  "cookiePolicy": {
+    "title": "Cookie policy",
+    "version": "Versione del consenso {{v}}. Questo elenco è generato dalla stessa configurazione del banner di consenso.",
+    "intro": "Footnote archivia solo ciò che gli serve per funzionare e chiede prima di archiviare qualsiasi altra cosa. L'archiviazione facoltativa parte solo dopo il tuo consenso e puoi cambiare scelta in qualsiasi momento.",
+    "kind": "Tipo",
+    "kinds": {
+      "cookie": "Cookie",
+      "localStorage": "Local storage",
+      "sessionStorage": "Session storage"
+    }
+  },
+  "consent": {
+    "title": "Le tue scelte sulla privacy",
+    "description": "Footnote usa l'archiviazione strettamente necessaria per farti accedere e ricordare la tua lingua. Con il tuo permesso ricorda anche le preferenze di visualizzazione e, dove le statistiche sono attive, conta le visualizzazioni di pagina in forma anonima. Nulla di facoltativo viene archiviato finché non scegli.",
+    "language": "Lingua",
+    "acceptAll": "Accetta tutto",
+    "rejectAll": "Rifiuta tutto",
+    "customise": "Personalizza",
+    "closeReject": "Chiudi e rifiuta l'archiviazione facoltativa",
+    "close": "Chiudi",
+    "save": "Salva le mie scelte",
+    "prefsTitle": "Personalizza le scelte sulla privacy",
+    "prefsIntro": "Scegli quale archiviazione facoltativa Footnote può usare. L'archiviazione necessaria non può essere disattivata perché il sito non funziona senza.",
+    "table": {
+      "name": "Nome",
+      "purpose": "Finalità",
+      "provider": "Fornitore",
+      "lifetime": "Conservato per"
+    },
+    "purposes": {
+      "consent": "Ricorda le tue scelte sulla privacy.",
+      "session": "Ti mantiene connesso.",
+      "security": "Protegge il flusso di accesso (PKCE code verifier).",
+      "language": "Ricorda la lingua che hai scelto.",
+      "preferences": "Ricorda tema, azienda selezionata, anno, sede e metodo Scope 2.",
+      "analytics": "Conta le visualizzazioni di pagina senza cookie né profili personali."
+    },
+    "lifetimes": {
+      "months6": "6 mesi",
+      "untilSignOut": "Fino a quando esci",
+      "untilChanged": "Fino a quando lo modifichi",
+      "session": "Fino alla chiusura della scheda"
+    },
+    "categories": {
+      "necessary": {
+        "title": "Strettamente necessari",
+        "description": "Servono per accedere, mantenere sicuro l'accesso, ricordare la lingua e ricordare queste scelte."
+      },
+      "preferences": {
+        "title": "Preferenze",
+        "description": "Ricorda le scelte di visualizzazione, come la modalità scura e l'ultimo anno consultato, in modo che sopravvivano a un ricaricamento."
+      },
+      "analytics": {
+        "title": "Statistiche",
+        "description": "Conteggi anonimi delle visualizzazioni di pagina che ci aiutano a capire quali pagine vengono usate. Nessun cookie, nessun tracciamento tra siti."
+      }
+    }
+  },
+  "auth": {
+    "promise": "Ogni numero cita la sua fonte.",
+    "demo": "Esplora la demo",
+    "demoHint": "Nessuna registrazione. Una copia privata di un'azienda fittizia, eliminata dopo 24 ore.",
+    "or": "oppure",
+    "email": "Email",
+    "password": "Password",
+    "newPassword": "Nuova password",
+    "passwordHint": "Almeno 10 caratteri. Alcune parole non collegate tra loro funzionano bene.",
+    "showPassword": "Mostra password",
+    "hidePassword": "Nascondi password",
+    "capsLock": "Il Blocco maiuscole è attivo",
+    "forgot": "Hai dimenticato la password?",
+    "magic": "Inviami un link di accesso via email",
+    "magicSent": "Se esiste un account per quell'indirizzo, un link di accesso è in arrivo.",
+    "google": "Continua con Google",
+    "notConfigured": "Il backend non è configurato per questa installazione, quindi l'accesso non è disponibile.",
+    "backToLogin": "Torna all'accesso",
+    "strength": {
+      "tooShort": "Troppo corta",
+      "weak": "Debole",
+      "fair": "Discreta",
+      "good": "Buona",
+      "strong": "Forte"
+    },
+    "errors": {
+      "email": "Inserisci un indirizzo email, come nome@azienda.com.",
+      "passwordRequired": "Inserisci la tua password.",
+      "passwordLength": "Usa almeno 10 caratteri.",
+      "weak": "Questa password è facile da indovinare. Aggiungi una o due parole.",
+      "invalid": "Email e password non corrispondono a nessun account.",
+      "rateLimit": "Troppi tentativi. Attendi un minuto e riprova.",
+      "signup": "Non è stato possibile creare l'account. Riprova, oppure accedi se ne hai già uno.",
+      "terms": "Accetta i termini e l'informativa sulla privacy per continuare.",
+      "demo": "Non è stato possibile avviare la demo. Riprova.",
+      "generic": "Qualcosa è andato storto. Riprova."
+    },
+    "login": {
+      "title": "Accedi",
+      "intro": "Bentornato.",
+      "submit": "Accedi",
+      "noAccount": "Non hai ancora un account?",
+      "signupLink": "Creane uno"
+    },
+    "signup": {
+      "title": "Crea il tuo account",
+      "intro": "Gratuito mentre Footnote è in accesso anticipato.",
+      "submit": "Crea account",
+      "haveAccount": "Hai già un account?",
+      "loginLink": "Accedi"
+    },
+    "terms": {
+      "before": "Accetto i",
+      "and": "e l'"
+    },
+    "verify": {
+      "title": "Controlla la tua email",
+      "intro": "Ti abbiamo inviato un link per confermare il tuo indirizzo.",
+      "body": "Apri il link nell'email per completare la registrazione. Se non è arrivata dopo qualche minuto, controlla la cartella spam."
+    },
+    "forgotPage": {
+      "title": "Reimposta la password",
+      "intro": "Inserisci la tua email e ti invieremo un link per scegliere una nuova password.",
+      "submit": "Invia link di reimpostazione",
+      "sent": "Se esiste un account per quell'indirizzo, un link di reimpostazione è in arrivo.",
+      "noSmtp": "L'email non è ancora configurata per questa installazione, quindi non è possibile inviare link di reimpostazione. Chiedi al gestore di reimpostare la tua password."
+    },
+    "reset": {
+      "title": "Scegli una nuova password",
+      "submit": "Salva la nuova password",
+      "expired": "Questo link di reimpostazione è scaduto o è già stato usato.",
+      "again": "Richiedi un nuovo link"
+    },
+    "invite": {
+      "title": "Unisciti a un'azienda",
+      "intro": "Sei stato invitato a un'azienda su Footnote.",
+      "accept": "Accetta l'invito",
+      "invalid": "Questo invito non è più valido. Chiedi un nuovo invito a chi te l'ha inviato.",
+      "signup": "Crea un account per accettare"
+    }
+  },
+  "app": {
+    "addBill": "Aggiungi una bolletta",
+    "company": "Azienda",
+    "demoBanner": "Azienda demo con dati generati. Le tue modifiche restano private e vengono eliminate dopo 24 ore.",
+    "demoVisitor": "Visitatore demo",
+    "sampleBanner": "Alcune cifre usano fattori di ESEMPIO che non provengono da un dataset pubblicato. Non usarle in un report.",
+    "staleBanner_one": "{{count}} risultato usa una versione del fattore più vecchia.",
+    "staleBanner_many": "{{count}} risultati usano una versione del fattore più vecchia.",
+    "staleBanner_other": "{{count}} risultati usano una versione del fattore più vecchia.",
+    "staleReview": "Controlla e ricalcola",
+    "readOnly": "Puoi vedere questa pagina ma non modificare nulla. Chiedi a un proprietario l'accesso come editor.",
+    "signOut": "Esci",
+    "theme": {
+      "light": "Passa al tema chiaro",
+      "dark": "Passa al tema scuro"
+    },
+    "nav": {
+      "label": "App",
+      "dashboard": "Dashboard",
+      "data": "Dati",
+      "import": "Importa",
+      "factors": "Fattori",
+      "targets": "Obiettivi",
+      "reports": "Report",
+      "settings": "Impostazioni"
+    },
+    "palette": {
+      "open": "Cerca o vai a…",
+      "title": "Menu dei comandi",
+      "description": "Aggiungi un dato o vai a una pagina",
+      "placeholder": "Digita una categoria o una pagina…",
+      "empty": "Nessun risultato.",
+      "add": "Aggiungi",
+      "addPrefix": "Aggiungi",
+      "goTo": "Vai a"
+    },
+    "onboarding": {
+      "title": "Configura la tua azienda",
+      "intro": "Qualche informazione sull'azienda e su dove opera. Potrai modificare tutto più tardi nelle Impostazioni.",
+      "company": "Azienda",
+      "name": "Nome dell'azienda",
+      "country": "Paese",
+      "employees": "Dipendenti",
+      "revenue": "Fatturato annuo",
+      "revenueHint": "Facoltativo. Serve per calcolare le emissioni per milione di fatturato.",
+      "currency": "Valuta",
+      "reportingYear": "Anno di rendicontazione",
+      "baseYear": "Anno base",
+      "baseYearHint": "L'anno con cui ti confronti, di solito il tuo primo anno completo di dati.",
+      "sites": "Sedi",
+      "sitesHint": "Ogni ufficio, stabilimento o magazzino. L'elettricità viene calcolata con il fattore di rete del paese della sede.",
+      "siteName": "Nome della sede {{n}}",
+      "siteCountry": "Paese",
+      "addSite": "Aggiungi una sede",
+      "removeSite": "Rimuovi {{name}}",
+      "submit": "Crea azienda"
+    },
+    "checklist": {
+      "title": "Verso un anno completo",
+      "complete": "Tutti i mesi compilati (ora {{share}})",
+      "electricity": "Elettricità per ogni sede",
+      "heating": "Combustibili per il riscaldamento",
+      "travel": "Viaggi di lavoro",
+      "commuting": "Spostamenti casa-lavoro dei dipendenti",
+      "target": "Un obiettivo di riduzione"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "intro": "La tua impronta di carbonio per il {{year}}. Ogni cifra si apre e mostra come è stata calcolata.",
+      "emptyTitle": "Ancora nessun dato",
+      "emptyBody": "Aggiungi la tua prima bolletta o importa un foglio di calcolo e la dashboard si riempie.",
+      "totals": "Totali",
+      "total": "Impronta di carbonio totale {{year}}",
+      "scope2": "Metodo Scope 2",
+      "lastYear": "Rispetto al {{year}}",
+      "noPrev": "Nessun anno precedente con cui confrontare.",
+      "up": "{{pct}} in più rispetto a {{prev}}",
+      "down": "{{pct}} in meno rispetto a {{prev}}",
+      "perEmployee": "Per dipendente",
+      "employees": "Dipendenti",
+      "perRevenue": "Per milione di {{currency}} di fatturato",
+      "millions": "milioni di {{currency}}",
+      "byScope": "Per scope",
+      "ofTotal": "del totale",
+      "monthly": "Mese per mese",
+      "largest": "Fonti principali",
+      "bySite": "Per sede",
+      "siteTotal": "Totale della sede",
+      "completeness": "Completezza",
+      "completenessIntro": "Quali mesi hanno dati per ogni sede e categoria. {{share}} dei mesi previsti è compilato.",
+      "missing": "Mancante",
+      "quality": "Qualità dei dati",
+      "qualityStatement": "{{measured}} di questa impronta di carbonio deriva da dati misurati, {{calculated}} da dati calcolati e {{estimated}} da stime."
+    },
+    "data": {
+      "title": "Dati",
+      "intro": "Ogni registrazione di attività alla base della tua impronta di carbonio. Filtra, apri una registrazione per modificarla o esporta.",
+      "filters": "Filtri",
+      "year": "Anno",
+      "period": "Periodo",
+      "count_one": "{{count}} registrazione",
+      "count_many": "{{count}} registrazioni",
+      "count_other": "{{count}} registrazioni",
+      "filteredByFigure_one": "Viene mostrata la {{count}} registrazione che compone una cifra.",
+      "filteredByFigure_many": "Vengono mostrate le {{count}} registrazioni che compongono una cifra.",
+      "filteredByFigure_other": "Vengono mostrate le {{count}} registrazioni che compongono una cifra.",
+      "clearFilter": "Mostra tutte le registrazioni",
+      "stale": "Fattore precedente",
+      "exportActivities": "Esporta registrazioni (CSV)",
+      "exportResults": "Esporta risultati (CSV)",
+      "emptyTitle": "Ancora nessuna registrazione",
+      "emptyBody": "Aggiungi una bolletta o importa un foglio di calcolo per iniziare.",
+      "noMatchTitle": "Nessuna registrazione corrisponde",
+      "noMatchBody": "Modifica o azzera i filtri."
+    },
+    "entry": {
+      "newTitle": "Aggiungi una registrazione",
+      "editTitle": "Modifica registrazione",
+      "intro": "Una bolletta, un viaggio o un periodo di consumo. L'anteprima mostra il risultato e il fattore prima di salvare.",
+      "category": "Categoria",
+      "site": "Sede",
+      "quantity": "Quantità",
+      "quantityHint": "Come indicata in bolletta o nei tuoi registri.",
+      "unit": "Unità",
+      "from": "Dal",
+      "to": "Al",
+      "quality": "Qualità dei dati",
+      "region": "Paese in cui è avvenuto",
+      "chooseCountry": "Scegli un paese",
+      "notes": "Note",
+      "evidence": "Documento di prova",
+      "evidenceHint": "PDF, immagine o CSV, fino a 10 MB.",
+      "evidenceDemo": "I caricamenti sono disattivati nella demo.",
+      "openEvidence": "Apri il documento di prova",
+      "preview": "Risultato",
+      "previewEmpty": "Inserisci una quantità per vedere il risultato.",
+      "noFactor": "Nessun fattore nella libreria corrisponde a questa categoria, unità e paese.",
+      "noSites": "Prima aggiungi una sede nelle Impostazioni.",
+      "notFound": "Questa registrazione non esiste o non puoi vederla.",
+      "saved": "Registrazione salvata",
+      "updated": "Registrazione aggiornata",
+      "deleted": "Registrazione eliminata",
+      "deleteTitle": "Eliminare {{name}}?",
+      "deleteBody": "La registrazione e i suoi risultati vengono rimossi dall'impronta di carbonio. La traccia di controllo conserva una copia di ciò che è stato eliminato.",
+      "deleteConfirm": "Elimina {{name}}"
+    },
+    "audit": {
+      "title": "Storico",
+      "empty": "Ancora nessuna modifica registrata.",
+      "insert": "Creato",
+      "update": "Modificato",
+      "delete": "Eliminato",
+      "by": "da {{id}}",
+      "system": "il sistema"
+    },
+    "import": {
+      "title": "Importa un foglio di calcolo",
+      "intro": "Carica un file CSV, associa le colonne, controlla l'anteprima, poi importa. Nulla viene salvato fino all'ultimo passaggio.",
+      "template": "Scarica il modello",
+      "step1": "1. Scegli un file",
+      "step1Hint": "Una riga per registrazione. Usa i nomi delle sedi esattamente come nelle Impostazioni: {{sites}}.",
+      "file": "File CSV",
+      "fileError": "Non è stato possibile leggere il file. Salvalo come CSV (UTF-8) e riprova.",
+      "empty": "Il file non contiene righe di dati.",
+      "step2": "2. Associa le colonne",
+      "step2Hint": "{{file}}: {{count}} righe. Scegli la colonna che contiene ogni campo.",
+      "notInFile": "Non presente nel file",
+      "mapRequired": "Associa tutti i campi obbligatori per continuare.",
+      "decimal": "Separatore decimale",
+      "decimalAuto": "Rileva",
+      "decimalComma": "Virgola (1.234,5)",
+      "decimalPoint": "Punto (1,234.5)",
+      "step3": "3. Controlla e importa",
+      "ready_one": "{{count}} riga pronta per l'importazione",
+      "ready_many": "{{count}} righe pronte per l'importazione",
+      "ready_other": "{{count}} righe pronte per l'importazione",
+      "errors_one": "{{count}} riga ha dei problemi",
+      "errors_many": "{{count}} righe hanno dei problemi",
+      "errors_other": "{{count}} righe hanno dei problemi",
+      "duplicates_one": "{{count}} duplicato verrà saltato",
+      "duplicates_many": "{{count}} duplicati verranno saltati",
+      "duplicates_other": "{{count}} duplicati verranno saltati",
+      "errorTable": "Righe con problemi",
+      "duplicateLines": "Duplicati",
+      "line": "Riga",
+      "problem": "Problema",
+      "submit_one": "Importa {{count}} riga",
+      "submit_many": "Importa {{count}} righe",
+      "submit_other": "Importa {{count}} righe",
+      "done": "Importate {{imported}} registrazioni, saltate {{skipped}}.",
+      "doneToast_one": "{{count}} registrazione importata",
+      "doneToast_many": "{{count}} registrazioni importate",
+      "doneToast_other": "{{count}} registrazioni importate",
+      "seeData": "Vedi i dati",
+      "fields": {
+        "site": "Sede",
+        "category": "Categoria",
+        "quantity": "Quantità",
+        "unit": "Unità",
+        "period_start": "Inizio periodo",
+        "period_end": "Fine periodo",
+        "quality": "Qualità dei dati",
+        "region": "Paese",
+        "notes": "Note"
+      },
+      "problems": {
+        "site": "Sede sconosciuta.",
+        "site_id": "Sede sconosciuta.",
+        "category": "Categoria sconosciuta.",
+        "quantity": "La quantità non è un numero maggiore o uguale a zero.",
+        "unit": "L'unità non è adatta alla categoria.",
+        "period_start": "La data di inizio non è una data.",
+        "period_end": "La data di fine manca o è precedente all'inizio.",
+        "quality": "La qualità deve essere misurata, calcolata o stimata.",
+        "region": "Il codice paese manca o è sconosciuto.",
+        "notes": "Le note sono troppo lunghe.",
+        "factor": "Nessun fattore corrisponde a questa riga."
+      },
+      "dup": {
+        "file": "Ripete una riga precedente di questo file",
+        "existing": "Già importato"
+      }
+    },
+    "factors": {
+      "title": "Fattori di emissione",
+      "intro": "Ogni fattore con fonte, anno, licenza e versione. I fattori non vengono mai modificati sul posto: una modifica crea una nuova versione e i risultati che usavano la vecchia vengono segnalati.",
+      "count_one": "{{count}} fattore",
+      "count_many": "{{count}} fattori",
+      "count_other": "{{count}} fattori",
+      "allVersions": "Mostra versioni precedenti",
+      "inUse": "In uso",
+      "none": "Nessun fattore corrisponde.",
+      "open": "Apri",
+      "yours": "La tua azienda",
+      "companyOwn": "Fattore specifico dell'azienda",
+      "region": "Regione",
+      "year": "Anno",
+      "method": "Metodo",
+      "methodHint": "Market-based è per un fattore del tuo fornitore di elettricità.",
+      "valueShort": "kg CO₂e per unità",
+      "value": "kg CO₂e per {{unit}}",
+      "versionShort": "Versione",
+      "versions": "Versioni",
+      "source": "Fonte",
+      "sourceHint": "Nome del documento o del dataset da cui proviene il valore.",
+      "sourceRequired": "Ogni fattore richiede una fonte.",
+      "url": "Link alla fonte",
+      "licence": "Licenza",
+      "ref": "Riferimento nella fonte",
+      "retrieved": "Recuperato il",
+      "addOverride": "Aggiungi un fattore aziendale",
+      "overrideIntro": "Usa un fattore del tuo fornitore o di una fonte migliore. Vale solo per la tua azienda e conserva la sua fonte.",
+      "newVersion": "Nuova versione",
+      "newVersionHint": "Salvando si crea una nuova versione. La vecchia resta e i risultati che la usavano vengono segnalati per il ricalcolo.",
+      "saveOverride": "Salva fattore",
+      "saveVersion": "Salva nuova versione",
+      "saved": "Fattore salvato"
+    },
+    "recalc": {
+      "title": "Ricalcola",
+      "intro": "Questi risultati usano un fattore che ora ha una versione più recente. Controlla la differenza, poi applicala.",
+      "emptyTitle": "Tutto è aggiornato",
+      "emptyBody": "Nessun risultato usa una versione precedente di un fattore.",
+      "factor": "Fattore",
+      "before": "Prima",
+      "after": "Dopo",
+      "summary": "{{count}} risultati: {{before}} t CO₂e ora, {{after}} t CO₂e dopo il ricalcolo.",
+      "apply_one": "Ricalcola {{count}} risultato",
+      "apply_many": "Ricalcola {{count}} risultati",
+      "apply_other": "Ricalcola {{count}} risultati",
+      "applied_one": "{{count}} risultato ricalcolato",
+      "applied_many": "{{count}} risultati ricalcolati",
+      "applied_other": "{{count}} risultati ricalcolati",
+      "snapshots": "I report che hai già condiviso mantengono i loro numeri congelati."
+    },
+    "targets": {
+      "title": "Obiettivi",
+      "intro": "Un obiettivo di riduzione con un percorso lineare a partire dall'anno base, e il piano per raggiungerlo.",
+      "target": "Obiettivo",
+      "baseYear": "Anno base",
+      "targetYear": "Anno obiettivo",
+      "reduction": "Riduzione",
+      "scopes": "Scope coperti",
+      "scopes12": "Scope 1 e 2",
+      "scopes123": "Scope 1, 2 e 3",
+      "set": "Imposta obiettivo",
+      "update": "Aggiorna obiettivo",
+      "saved": "Obiettivo salvato",
+      "invalid": "Inserisci una riduzione tra 0 e 100 % e un anno obiettivo successivo all'anno base.",
+      "ownerOnly": "Nessun obiettivo impostato. Solo un proprietario può impostarne uno.",
+      "statement": "Ridurre le emissioni di {{scopes}} del {{pct}} dal {{base}} al {{year}}.",
+      "onTrack": "In linea con il percorso nel {{year}}.",
+      "offTrack": "Sopra il percorso nel {{year}}.",
+      "noData": "Aggiungi dati per un anno successivo all'anno base per vedere i progressi.",
+      "disclaimer": "Una linea retta tra l'anno base e l'obiettivo. Non è stata convalidata da alcun ente esterno.",
+      "chart": "Percorso verso l'obiettivo"
+    },
+    "plan": {
+      "title": "Piano di riduzione",
+      "summary": "Le azioni aperte dovrebbero far risparmiare {{saving}} t CO₂e all'anno.",
+      "add": "Aggiungi un'azione",
+      "action": "Azione",
+      "saving": "Risparmio previsto",
+      "cost": "Costo ({{currency}})",
+      "costShort": "Costo",
+      "owner": "Responsabile",
+      "due": "Scadenza",
+      "status": "Stato",
+      "statusFor": "Stato di {{title}}",
+      "statuses": {
+        "planned": "Pianificata",
+        "in_progress": "In corso",
+        "done": "Completata"
+      },
+      "remove": "Rimuovi {{title}}",
+      "removed": "{{title}} rimossa",
+      "emptyTitle": "Ancora nessuna azione",
+      "emptyBody": "Elenca cosa cambierai, come un cambio di fornitore o una politica sui viaggi, con il risparmio che ti aspetti."
+    },
+    "reports": {
+      "title": "Report",
+      "intro": "Scegli un anno, una lingua e le sezioni. Stampalo o condividi una copia congelata tramite link.",
+      "print": "Stampa o salva come PDF",
+      "year": "Anno",
+      "language": "Lingua del report",
+      "languageHint": "Indipendente dalla lingua in cui usi l'app.",
+      "sections": "Sezioni",
+      "section": {
+        "summary": "Sintesi",
+        "scopes": "Scope e categorie",
+        "sites": "Sedi",
+        "trend": "Andamento mensile",
+        "target": "Obiettivo",
+        "plan": "Piano di riduzione",
+        "methodology": "Metodologia"
+      },
+      "previewNote": "Anteprima. Note a piè di pagina e fonti sono sempre incluse.",
+      "emptyTitle": "Ancora nulla da riportare",
+      "emptyBody": "Aggiungi prima dei dati: il report viene creato da quelli.",
+      "links": "Link di condivisione",
+      "linksIntro": "Un link di condivisione mostra una copia congelata del report così com'è ora. Le modifiche successive non la influenzano. I link scadono e puoi revocarli in qualsiasi momento.",
+      "expires": "Scade dopo",
+      "days_one": "{{count}} giorno",
+      "days_many": "{{count}} giorni",
+      "days_other": "{{count}} giorni",
+      "share": "Crea link di condivisione",
+      "copied": "Link copiato",
+      "copy": "Copia link",
+      "revoke": "Revoca",
+      "revoked": "Link revocato",
+      "created": "Creato",
+      "expiresOn": "Scade",
+      "status": "Stato",
+      "statuses": {
+        "active": "Attivo",
+        "expired": "Scaduto",
+        "revoked": "Revocato"
+      },
+      "linkActions": "Azioni"
+    },
+    "settings": {
+      "title": "Impostazioni",
+      "company": "Azienda",
+      "sites": "Sedi",
+      "team": "Team",
+      "account": "Account",
+      "ownerOnly": "Solo un proprietario può modificare i dati dell'azienda.",
+      "site": "Sede",
+      "records": "Registrazioni",
+      "addSite": "Aggiungi sede",
+      "removeSite": "Elimina {{name}}",
+      "removeSiteBody_one": "Verrà eliminata anche la {{count}} registrazione della sede e i suoi risultati. La traccia di controllo conserva una copia.",
+      "removeSiteBody_many": "Verranno eliminate anche le {{count}} registrazioni della sede e i loro risultati. La traccia di controllo conserva una copia.",
+      "removeSiteBody_other": "Verranno eliminate anche le {{count}} registrazioni della sede e i loro risultati. La traccia di controllo conserva una copia.",
+      "siteRemoved": "{{name}} eliminata",
+      "member": "Membro",
+      "you": "tu",
+      "role": "Ruolo",
+      "roleFor": "Ruolo di {{name}}",
+      "roles": {
+        "viewer": "Lettore",
+        "editor": "Editor",
+        "owner": "Proprietario"
+      },
+      "rolesHelp": "I lettori possono vedere tutto. Gli editor possono anche aggiungere e modificare registrazioni, uso dei fattori e piano. I proprietari possono anche modificare azienda, sedi, team, obiettivo e link di condivisione.",
+      "removeMember": "Rimuovi {{name}}",
+      "removeMemberBody": "Perde subito l'accesso a questa azienda. Le sue modifiche passate restano nella traccia di controllo.",
+      "invites": "Inviti",
+      "invitesHelp": "Crea un link di invito e invialo tu stesso. Ogni link funziona una sola volta e scade dopo 14 giorni.",
+      "inviteEmail": "Email (facoltativa, come promemoria)",
+      "createInvite": "Crea link di invito",
+      "anyone": "Chiunque abbia il link",
+      "expires": "scade il {{date}}",
+      "demoVisitor": "Visitatore demo",
+      "profile": "Profilo",
+      "theme": "Tema",
+      "themes": {
+        "system": "Come il mio dispositivo",
+        "light": "Chiaro",
+        "dark": "Scuro"
+      },
+      "themeNote": "Viene ricordato tra una visita e l'altra solo se consenti l'archiviazione delle preferenze nelle Impostazioni cookie.",
+      "export": "Esporta i miei dati",
+      "exportHelp": "Scarica il tuo account e tutte le aziende di cui fai parte in un unico file JSON.",
+      "exportButton": "Scarica JSON",
+      "delete": "Elimina account",
+      "deleteHelp": "Elimina il tuo account. Le aziende di cui sei l'unico proprietario vengono eliminate con tutti i loro dati e file. L'operazione non può essere annullata.",
+      "deleteButton": "Elimina il mio account",
+      "deleteTitle": "Eliminare il tuo account?",
+      "deleteBody": "Il tuo account e ogni azienda di cui sei l'unico proprietario verranno eliminati definitivamente, comprese registrazioni, report, link di condivisione e file di prova. L'operazione non può essere annullata.",
+      "deleteType": "Digita {{word}} per confermare",
+      "deleteWord": "ELIMINA",
+      "deleteConfirm": "Elimina definitivamente",
+      "deleted": "Il tuo account è stato eliminato."
+    }
+  },
+  "categories": {
+    "natural_gas": "Gas naturale",
+    "heating_oil": "Olio combustibile",
+    "lpg": "GPL",
+    "fleet_diesel": "Veicoli aziendali (diesel)",
+    "fleet_petrol": "Veicoli aziendali (benzina)",
+    "electricity": "Elettricità",
+    "district_heating": "Teleriscaldamento",
+    "air_domestic": "Voli (nazionali)",
+    "air_short_haul": "Voli (corto raggio)",
+    "air_long_haul": "Voli (lungo raggio)",
+    "rail": "Treno (nazionale)",
+    "rail_international": "Treno (internazionale)",
+    "car_travel": "Viaggi di lavoro in auto",
+    "hotel_nights": "Notti in hotel",
+    "commute_car": "Spostamenti casa-lavoro in auto",
+    "commute_bus": "Spostamenti casa-lavoro in autobus",
+    "commute_rail": "Spostamenti casa-lavoro in treno"
+  },
+  "units": {
+    "kWh": "kWh",
+    "MWh": "MWh",
+    "GJ": "GJ",
+    "m3": "m³",
+    "litres": "litri",
+    "kg": "kg",
+    "tonnes": "tonnellate",
+    "pkm": "passeggeri-km",
+    "pmiles": "passeggeri-miglia",
+    "km": "km",
+    "miles": "miglia",
+    "room-nights": "notti-camera",
+    "kgCO2e": "kg CO₂e",
+    "tCO2e": "t CO₂e",
+    "tCO2ePerYear": "t CO₂e all'anno",
+    "kgPer": "kg CO₂e per {{unit}}"
+  },
+  "scopes": {
+    "1": "Scope 1",
+    "2": "Scope 2",
+    "3": "Scope 3",
+    "desc1": "Combustibili bruciati in sede e nei veicoli aziendali",
+    "desc2": "Elettricità e calore acquistati",
+    "desc3": "Viaggi di lavoro, notti in hotel e spostamenti casa-lavoro"
+  },
+  "methods": {
+    "location": "Location-based",
+    "market": "Market-based"
+  },
+  "quality": {
+    "measured": "Misurato",
+    "calculated": "Calcolato",
+    "estimated": "Stimato",
+    "hint": {
+      "measured": "Letto da un contatore, una bolletta o un biglietto.",
+      "calculated": "Ricavato da altri dati, come la distanza calcolata dagli indirizzi.",
+      "estimated": "Una stima ragionata, ad esempio dall'anno scorso o da una sede simile."
+    }
+  },
+  "notes": {
+    "region_fallback": "Nessun fattore per questo paese nella libreria, quindi è stato usato il fattore del Regno Unito.",
+    "market_fallback": "Nessun fattore del fornitore inserito, quindi per il valore market-based è stata usata la media della rete."
+  },
+  "cited": {
+    "open": "Mostra come è stato calcolato questo numero",
+    "working": "Calcolo",
+    "factor": "Apri il fattore",
+    "version": "v{{v}}",
+    "records_one": "{{count}} registrazione",
+    "records_many": "{{count}} registrazioni",
+    "records_other": "{{count}} registrazioni",
+    "seeRecords": "Vedi le registrazioni",
+    "more_one": "e {{count}} altro fattore",
+    "more_many": "e altri {{count}} fattori",
+    "more_other": "e altri {{count}} fattori",
+    "sample": "Fattore di ESEMPIO, non proveniente da un dataset pubblicato",
+    "noData": "Nessun dato"
+  },
+  "charts": {
+    "viewTable": "Vedi come tabella",
+    "viewChart": "Vedi come grafico",
+    "month": "Mese",
+    "year": "Anno",
+    "monthlySummary": "Il mese più alto è stato {{month}} con {{value}} t CO₂e.",
+    "largestSummary": "La fonte principale è {{category}}, {{share}} del totale.",
+    "targetPath": "Percorso verso l'obiettivo",
+    "actual": "Effettivo",
+    "projected": "Con le azioni pianificate",
+    "targetSummary": "Da {{base}} t CO₂e nell'anno base a {{target}} t CO₂e entro il {{year}}. Con le azioni pianificate: {{projected}} t CO₂e."
+  },
+  "validation": {
+    "required": "Questo campo è obbligatorio.",
+    "number": "Inserisci un numero.",
+    "quantity": "Inserisci una quantità pari o superiore a zero.",
+    "period": "La data di fine deve essere uguale o successiva a quella di inizio.",
+    "region": "Scegli il paese in cui è avvenuto.",
+    "evidence": "Usa un file PDF, immagine o CSV fino a 10 MB."
+  },
+  "report": {
+    "title": "Impronta di carbonio {{year}}",
+    "generated": "Generato il {{date}}",
+    "demo": "Azienda demo con dati generati. Non è l'impronta di carbonio di un'azienda reale.",
+    "sample": "Questo report contiene fattori di ESEMPIO che non provengono da un dataset pubblicato. Non farci affidamento.",
+    "summary": "Sintesi",
+    "summaryText": "Nel {{year}} l'azienda ha emesso {{location}} (location-based). Con il metodo market-based per l'elettricità, il totale è {{market}}.",
+    "up": "È il {{pct}} in più rispetto al {{year}}.",
+    "down": "È il {{pct}} in meno rispetto al {{year}}.",
+    "perEmployee": "Per dipendente",
+    "perRevenue": "Per milione di {{currency}} di fatturato",
+    "completeness": "Mesi con dati",
+    "scopes": "Scope e categorie",
+    "scope": "Scope",
+    "share": "Quota",
+    "byCategory": "Per categoria",
+    "category": "Categoria",
+    "sites": "Sedi",
+    "site": "Sede",
+    "country": "Paese",
+    "trend": "Andamento mensile",
+    "month": "Mese",
+    "trendSummary": "Emissioni mensili impilate per scope. Il mese più alto è stato {{month}} con {{max}} t CO₂e.",
+    "target": "Obiettivo",
+    "targetText": "L'azienda si propone di ridurre le emissioni degli scope {{scopes}} del {{pct}} dal {{base}} al {{year}}: da {{baseKg}} a {{targetKg}}.",
+    "onTrack": "Nel {{year}} le emissioni sono state {{kg}}, pari o inferiori al percorso lineare di {{path}}.",
+    "offTrack": "Nel {{year}} le emissioni sono state {{kg}}, superiori al percorso lineare di {{path}}.",
+    "targetNote": "Il percorso è una linea retta tra l'anno base e l'anno obiettivo. Non è stato convalidato da alcun ente esterno.",
+    "plan": "Piano di riduzione",
+    "action": "Azione",
+    "saving": "Risparmio previsto all'anno",
+    "status": "Stato",
+    "methodology": "Metodologia",
+    "method": {
+      "boundary": "Questo report segue la struttura degli scope del GHG Protocol. Lo Scope 1 comprende i combustibili bruciati in sede e nei veicoli aziendali. Lo Scope 2 comprende l'elettricità e il teleriscaldamento acquistati. Lo Scope 3 comprende viaggi di lavoro, notti in hotel e spostamenti casa-lavoro dei dipendenti; le altre categorie dello Scope 3 non sono incluse.",
+      "scope2": "Lo Scope 2 si riporta in due modi. I valori basati sulla localizzazione (location-based) usano il fattore medio della rete del paese in cui è stata consumata l'elettricità. I valori market-based usano il fattore del fornitore dell'azienda, se inserito, altrimenti la media della rete, come indicato nelle note a piè di pagina.",
+      "allocation": "Le registrazioni che coprono più mesi vengono ripartite su quei mesi in proporzione al numero di giorni. I risultati sono archiviati senza arrotondamenti e arrotondati solo per la visualizzazione, quindi i totali possono differire dalla somma delle righe arrotondate.",
+      "quality": "Del totale location-based, {{measured}} deriva da dati misurati, {{calculated}} da dati calcolati e {{estimated}} da stime.",
+      "factors": "I fattori per l'elettricità dei paesi UE, della Norvegia, della Svizzera e dell'Islanda provengono dai dati annuali sull'elettricità di Ember (intensità di emissione lungo il ciclo di vita della generazione). Gli altri fattori, e l'elettricità nel Regno Unito, provengono dai UK Government GHG Conversion Factors for Company Reporting. Ogni nota a piè di pagina indica il fattore, la sua versione e la sua fonte."
+    },
+    "footnotes": "Note a piè di pagina",
+    "seeNotes": "Vedi le note {{notes}}",
+    "sourceLine": "Fonte: {{source}}, versione del fattore {{version}}.",
+    "licence": "Licenza: {{licence}}.",
+    "sampleFactor": "Fattore di ESEMPIO, non proveniente da un dataset pubblicato.",
+    "sources": "Fonti",
+    "footer": "Creato con Footnote. Questo report è una copia congelata realizzata il {{date}}; le modifiche successive ai dati non la cambiano."
+  },
+  "shared": {
+    "title": "Report condiviso",
+    "invalidTitle": "Questo link non è più valido",
+    "invalidBody": "Il link è scaduto o è stato revocato dall'azienda che lo ha condiviso. Chiedine uno nuovo.",
+    "home": "Vai a Footnote",
+    "frozen": "Una copia congelata, condivisa in sola lettura. Non cambia quando cambiano i dati dell'azienda."
+  }
+}

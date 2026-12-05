@@ -1,0 +1,1052 @@
+{
+  "nav": {
+    "main": "Main",
+    "menu": "Menu",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "signIn": "Sign in",
+    "start": "Start free",
+    "openApp": "Open the app"
+  },
+  "footer": {
+    "label": "Site footer",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "imprint": "Imprint",
+    "cookieSettings": "Cookie settings",
+    "cookiePolicy": "Cookie policy"
+  },
+  "common": {
+    "all": "All",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "done": "Done",
+    "todo": "To do",
+    "language": "Language",
+    "loading": "Loading…",
+    "next": "Next",
+    "previous": "Previous",
+    "pageOf": "Page {{n}} of {{total}}",
+    "save": "Save",
+    "saved": "Saved",
+    "undo": "Undo"
+  },
+  "hero": {
+    "figureLabel": "Example footprint",
+    "figureCaption": "Example: 48,200 kWh of gas and 36,500 kWh of electricity at a UK office in 2026. Hover, tap or focus the number to see how it was worked out."
+  },
+  "landing": {
+    "metaTitle": "Carbon accounting where every number cites its source",
+    "eyebrow": "Carbon accounting for small companies",
+    "title": "Every number cites its source.",
+    "lead": "Footnote turns your energy bills, travel and commuting into a carbon footprint you can defend. Each figure opens to show the working: quantity × factor = result, with the source, year and version.",
+    "ctaSignup": "Create a free account",
+    "ctaDemo": "Explore the demo",
+    "why": {
+      "title": "Why footnotes",
+      "copied": {
+        "title": "Numbers get copied",
+        "body": "A footprint ends up in tenders, annual reports and customer questionnaires. Whoever reads it should be able to check where it came from."
+      },
+      "trail": {
+        "title": "The trail stays attached",
+        "body": "Every result keeps the record it came from and the exact factor version it used. Change a record and the history shows who changed what, and when."
+      },
+      "reproduce": {
+        "title": "Anyone can reproduce it",
+        "body": "Factors come from published, licensed datasets, never typed in from memory. The working is plain multiplication, so an auditor can redo it with a calculator."
+      }
+    },
+    "how": {
+      "title": "How it works",
+      "add": {
+        "title": "Add what you used",
+        "body": "Type in a bill or import a spreadsheet: electricity, heating, vehicles, business travel, hotel nights and commuting."
+      },
+      "see": {
+        "title": "See where it comes from",
+        "body": "The dashboard splits the footprint by scope, category, site and month, and shows which months are still missing."
+      },
+      "send": {
+        "title": "Send a report you can defend",
+        "body": "Build a report in any of six languages, with footnotes and sources. Print it, or share a frozen read-only link that expires."
+      }
+    },
+    "features": {
+      "title": "What is in it",
+      "cited": {
+        "title": "Cited numbers",
+        "body": "Hover, tap or focus any figure to open its working and jump to the factor or the records behind it.",
+        "alt": "A total with its working open: quantity times factor equals result, with the source and version."
+      },
+      "entry": {
+        "title": "Quick entry",
+        "body": "One form for every category, with a live preview of the result and the factor it will use.",
+        "alt": "The activity form with a live preview of the calculated emissions."
+      },
+      "import": {
+        "title": "CSV import",
+        "body": "Map your columns, preview the rows, see errors by line number and skip duplicates.",
+        "alt": "The import preview listing rows with errors by line number."
+      },
+      "dashboard": {
+        "title": "Dashboard",
+        "body": "Year on year, by scope, category and site, a monthly trend, intensity figures and a completeness grid.",
+        "alt": "The dashboard with totals, a monthly chart stacked by scope and a completeness grid."
+      },
+      "targets": {
+        "title": "Targets and plan",
+        "body": "Set a reduction target, see a straight-line path to it, and track the actions that should get you there.",
+        "alt": "A target chart with the straight-line path, actual years and the projection."
+      },
+      "report": {
+        "title": "Reports",
+        "body": "A4 print layout with numbered footnotes and a source list, in a language independent of your interface.",
+        "alt": "A printed report page with footnote numbers next to each figure."
+      }
+    },
+    "sample": {
+      "title": "A sample report",
+      "body": "Four pages from a report built from the demo company's generated data. The company and its numbers are fictional.",
+      "prev": "Previous page",
+      "next": "Next page",
+      "page": "Page {{n}} of {{total}}",
+      "pageAlt": "Sample report, page {{n}} of {{total}}"
+    },
+    "final": {
+      "title": "See it with real-looking data first",
+      "body": "The demo opens a private copy of a fictional company. Change anything; it is deleted after 24 hours."
+    }
+  },
+  "pricing": {
+    "title": "Pricing",
+    "example": "Example pricing for illustration. Footnote is not offering paid plans yet.",
+    "perYear": "per year",
+    "sites_one": "{{count}} site",
+    "sites_other": "Up to {{count}} sites",
+    "cta": "Start free",
+    "plans": {
+      "single": {
+        "name": "Single site",
+        "features": [
+          "All categories and the full factor library",
+          "Reports in six languages",
+          "Share links and CSV exports",
+          "Up to 3 team members"
+        ]
+      },
+      "growing": {
+        "name": "Growing",
+        "features": [
+          "Everything in Single site",
+          "Company-specific factor versions",
+          "Up to 10 team members",
+          "Targets and reduction plan"
+        ]
+      },
+      "multi": {
+        "name": "Multi-site",
+        "features": [
+          "Everything in Growing",
+          "Unlimited team members",
+          "Site-level reports",
+          "Priority support"
+        ]
+      }
+    }
+  },
+  "faq": {
+    "title": "Questions and answers",
+    "items": {
+      "what": {
+        "q": "What does Footnote measure?",
+        "a": "Scope 1 (fuels you burn and company vehicles), Scope 2 (electricity and district heating) and the parts of Scope 3 most small companies can measure: business travel, hotel nights and employee commuting. It follows the scope structure of the GHG Protocol."
+      },
+      "factors": {
+        "q": "Where do the emission factors come from?",
+        "a": "From published datasets, imported by a script and never typed in by hand: the UK Government GHG Conversion Factors for Company Reporting (DESNZ, Open Government Licence v3.0) and, for electricity in EU countries, Norway, Switzerland and Iceland, Ember's yearly electricity data (CC BY 4.0). Every factor row carries its source, year, licence and version."
+      },
+      "claims": {
+        "q": "Is Footnote certified?",
+        "a": "No. Footnote is not certified by anyone and does not make your report compliant with any law or standard. It follows the scope structure of the GHG Protocol and shows its working so that you, your customers or an auditor can check every figure."
+      },
+      "methods": {
+        "q": "Why are there two electricity figures?",
+        "a": "Scope 2 is reported two ways. Location-based uses the average grid factor where the electricity was used. Market-based uses the factor from your supplier contract; if you have not entered one, Footnote falls back to the grid average and says so in the footnote."
+      },
+      "check": {
+        "q": "How can I check a number?",
+        "a": "Hover, tap or focus it. The working opens: quantity × factor = result, with the source, year and version. From there you can open the factor or the records behind the figure."
+      },
+      "data": {
+        "q": "Where is my data stored?",
+        "a": "In a Postgres database in the EU, with row-level security so each company can only see its own data. Evidence files are stored privately and are only reachable through short-lived signed links."
+      },
+      "export": {
+        "q": "Can I take my data with me?",
+        "a": "Yes. Export activities and results as CSV at any time, or download everything about your account as JSON from Settings. You can also delete your account there."
+      },
+      "demo": {
+        "q": "What is the demo?",
+        "a": "A private copy of a fictional company with generated data, made just for you when you open it. Nothing you change there reaches anyone else, and it is deleted after 24 hours."
+      }
+    }
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "oops": "This page could not be shown",
+    "body": "An unexpected error stopped this page. Reloading usually helps. Nothing you saved has been lost.",
+    "reload": "Reload",
+    "home": "Go to the home page",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The address may be mistyped, or the page has moved.",
+    "generic": "Something went wrong. Please try again.",
+    "load": "Your data could not be loaded. Check your connection and reload the page.",
+    "save": "That could not be saved. Check your connection and try again."
+  },
+  "legal": {
+    "templateNotice": "Template awaiting legal review. Text in [BRACKETS] must be completed by the operator before this site is used with real customers.",
+    "privacy": {
+      "title": "Privacy policy",
+      "updated": "Last updated: [DATE]",
+      "sections": [
+        {
+          "h": "Who is responsible",
+          "p": [
+            "The controller for this website and the Footnote application is [COMPANY NAME], [ADDRESS], [EMAIL]. [If required: our data protection officer can be reached at [DPO EMAIL].]"
+          ]
+        },
+        {
+          "h": "What we process",
+          "p": [
+            "Account data: your email address, a hashed password, and the time you signed up and last signed in.",
+            "Company data you enter: company name, country, number of employees, revenue, sites, activity records (such as energy use or travel), targets, actions and reports.",
+            "Evidence files you upload, such as bills, stored privately.",
+            "An audit trail of changes to activity records and emission factors, including which account made each change.",
+            "Technical data needed to deliver the site, such as IP address and browser type in server logs kept by our hosting providers."
+          ]
+        },
+        {
+          "h": "Why, and on what legal basis",
+          "p": [
+            "To provide the service you signed up for (Art. 6(1)(b) GDPR).",
+            "To keep the service secure and to keep an audit trail of changes (Art. 6(1)(f) GDPR, our legitimate interest in a reliable and traceable service).",
+            "Optional analytics only if you consent (Art. 6(1)(a) GDPR). You can withdraw consent at any time through \"Cookie settings\" in the footer."
+          ]
+        },
+        {
+          "h": "Processors",
+          "p": [
+            "Database, authentication and file storage: Supabase, in an EU region ([REGION]). [Add Supabase's contracting entity and data processing agreement.]",
+            "Website hosting: Vercel Inc. [Describe the data transferred, the safeguards for transfers outside the EU and the data processing agreement.]",
+            "Fonts are served from our own domain. The site makes no requests to Google Fonts.",
+            "[If enabled: Plausible Analytics (EU), only after consent; it sets no cookies.]"
+          ]
+        },
+        {
+          "h": "How long we keep data",
+          "p": [
+            "Account and company data: until you delete your account or the company.",
+            "Demo sandboxes and anonymous demo accounts: deleted automatically after 24 hours.",
+            "Your consent choice: 6 months, then we ask again.",
+            "[Server logs: as set by the hosting providers; add their retention periods.]"
+          ]
+        },
+        {
+          "h": "Your rights",
+          "p": [
+            "You can access, correct, export and delete your data. Export and deletion are available directly in Settings.",
+            "You can object to processing based on legitimate interest, and withdraw consent at any time.",
+            "You can complain to a data protection supervisory authority, for example [AUTHORITY NAME AND ADDRESS]."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of use",
+      "updated": "Last updated: [DATE]",
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "These terms govern your use of Footnote, operated by [COMPANY NAME], [ADDRESS] (\"we\")."
+          ]
+        },
+        {
+          "h": "The service",
+          "p": [
+            "Footnote helps you calculate a carbon footprint from data you enter, using published emission factors. It follows the scope structure of the GHG Protocol.",
+            "Footnote is not certified by any body, and using it does not make a report compliant with any law, regulation or standard. You are responsible for the data you enter and for how you use the results."
+          ]
+        },
+        {
+          "h": "Your account",
+          "p": [
+            "Keep your password safe. You are responsible for activity under your account.",
+            "Company owners decide who can see and change their company's data."
+          ]
+        },
+        {
+          "h": "Acceptable use",
+          "p": [
+            "Do not use the service to break the law, to upload malware, or to try to reach other companies' data."
+          ]
+        },
+        {
+          "h": "Emission factor licences",
+          "p": [
+            "Factors are reproduced under their licences, shown next to each factor: the Open Government Licence v3.0 for UK Government conversion factors and CC BY 4.0 for Ember data."
+          ]
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "[Limitation of liability clause, to be drafted under the applicable law.]"
+          ]
+        },
+        {
+          "h": "Changes and termination",
+          "p": [
+            "[How changes to these terms are announced, notice periods, and what happens to data when an account ends.]"
+          ]
+        },
+        {
+          "h": "Governing law",
+          "p": [
+            "[Governing law and place of jurisdiction.]"
+          ]
+        }
+      ]
+    },
+    "imprint": {
+      "title": "Imprint",
+      "updated": "Last updated: [DATE]",
+      "sections": [
+        {
+          "h": "Operator",
+          "p": [
+            "[COMPANY NAME]",
+            "[STREET AND NUMBER]",
+            "[POSTCODE AND CITY], [COUNTRY]"
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Email: [EMAIL]",
+            "[Phone: [PHONE]]"
+          ]
+        },
+        {
+          "h": "Registration",
+          "p": [
+            "[Register court and registration number]",
+            "[VAT identification number]",
+            "Represented by: [NAME OF LEGAL REPRESENTATIVE]"
+          ]
+        },
+        {
+          "h": "Responsible for content",
+          "p": [
+            "[NAME, ADDRESS]"
+          ]
+        }
+      ]
+    }
+  },
+  "cookiePolicy": {
+    "title": "Cookie policy",
+    "version": "Consent version {{v}}. This list is generated from the same configuration as the consent banner.",
+    "intro": "Footnote stores only what it needs to work, and asks before storing anything else. Optional storage starts only after you agree, and you can change your choice at any time.",
+    "kind": "Type",
+    "kinds": {
+      "cookie": "Cookie",
+      "localStorage": "Local storage",
+      "sessionStorage": "Session storage"
+    }
+  },
+  "consent": {
+    "title": "Your privacy choices",
+    "description": "Footnote uses storage that is strictly necessary to sign you in and remember your language. With your permission it also remembers display preferences, and counts page views anonymously where analytics is switched on. Nothing optional is stored until you choose.",
+    "language": "Language",
+    "acceptAll": "Accept all",
+    "rejectAll": "Reject all",
+    "customise": "Customise",
+    "closeReject": "Close and reject optional storage",
+    "close": "Close",
+    "save": "Save my choices",
+    "prefsTitle": "Customise privacy choices",
+    "prefsIntro": "Choose which optional storage Footnote may use. Necessary storage cannot be switched off because the site does not work without it.",
+    "table": {
+      "name": "Name",
+      "purpose": "Purpose",
+      "provider": "Provider",
+      "lifetime": "Kept for"
+    },
+    "purposes": {
+      "consent": "Remembers your privacy choices.",
+      "session": "Keeps you signed in.",
+      "security": "Protects the sign-in flow (PKCE code verifier).",
+      "language": "Remembers the language you chose.",
+      "preferences": "Remembers your theme, selected company, year, site and Scope 2 method.",
+      "analytics": "Counts page views without cookies or personal profiles."
+    },
+    "lifetimes": {
+      "months6": "6 months",
+      "untilSignOut": "Until you sign out",
+      "untilChanged": "Until you change it",
+      "session": "Until the tab is closed"
+    },
+    "categories": {
+      "necessary": {
+        "title": "Strictly necessary",
+        "description": "Needed to sign in, keep the sign-in secure, remember your language and remember these choices."
+      },
+      "preferences": {
+        "title": "Preferences",
+        "description": "Remembers display choices such as dark mode and the year you last looked at, so they survive a reload."
+      },
+      "analytics": {
+        "title": "Analytics",
+        "description": "Anonymous page view counts that help us see which pages are used. No cookies, no cross-site tracking."
+      }
+    }
+  },
+  "auth": {
+    "promise": "Every number cites its source.",
+    "demo": "Explore the demo",
+    "demoHint": "No sign-up. A private copy of a fictional company, deleted after 24 hours.",
+    "or": "or",
+    "email": "Email",
+    "password": "Password",
+    "newPassword": "New password",
+    "passwordHint": "At least 10 characters. A few unrelated words work well.",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "capsLock": "Caps Lock is on",
+    "forgot": "Forgot your password?",
+    "magic": "Email me a sign-in link",
+    "magicSent": "If an account exists for that address, a sign-in link is on its way.",
+    "google": "Continue with Google",
+    "notConfigured": "The backend is not configured for this deployment, so sign-in is unavailable.",
+    "backToLogin": "Back to sign in",
+    "strength": {
+      "tooShort": "Too short",
+      "weak": "Weak",
+      "fair": "Fair",
+      "good": "Good",
+      "strong": "Strong"
+    },
+    "errors": {
+      "email": "Enter an email address, like name@company.com.",
+      "passwordRequired": "Enter your password.",
+      "passwordLength": "Use at least 10 characters.",
+      "weak": "This password is easy to guess. Add another word or two.",
+      "invalid": "That email and password do not match an account.",
+      "rateLimit": "Too many attempts. Wait a minute and try again.",
+      "signup": "The account could not be created. Try again, or sign in if you already have one.",
+      "terms": "Please accept the terms and the privacy policy to continue.",
+      "demo": "The demo could not be started. Please try again.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "login": {
+      "title": "Sign in",
+      "intro": "Welcome back.",
+      "submit": "Sign in",
+      "noAccount": "No account yet?",
+      "signupLink": "Create one"
+    },
+    "signup": {
+      "title": "Create your account",
+      "intro": "Free while Footnote is in early access.",
+      "submit": "Create account",
+      "haveAccount": "Already have an account?",
+      "loginLink": "Sign in"
+    },
+    "terms": {
+      "before": "I accept the",
+      "and": "and the"
+    },
+    "verify": {
+      "title": "Check your email",
+      "intro": "We sent you a link to confirm your address.",
+      "body": "Open the link in that email to finish signing up. If it has not arrived after a few minutes, check your spam folder."
+    },
+    "forgotPage": {
+      "title": "Reset your password",
+      "intro": "Enter your email and we will send you a link to choose a new password.",
+      "submit": "Send reset link",
+      "sent": "If an account exists for that address, a reset link is on its way.",
+      "noSmtp": "Email is not set up for this deployment yet, so reset links cannot be sent. Ask the operator to reset your password."
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "submit": "Save new password",
+      "expired": "This reset link has expired or was already used.",
+      "again": "Request a new link"
+    },
+    "invite": {
+      "title": "Join a company",
+      "intro": "You have been invited to a company on Footnote.",
+      "accept": "Accept invitation",
+      "invalid": "This invitation is no longer valid. Ask the person who sent it for a new one.",
+      "signup": "Create an account to accept"
+    }
+  },
+  "app": {
+    "addBill": "Add a bill",
+    "company": "Company",
+    "demoBanner": "Demo company with generated data. Your changes stay private and are deleted after 24 hours.",
+    "demoVisitor": "Demo visitor",
+    "sampleBanner": "Some figures use SAMPLE factors that are not from a published dataset. Do not use them in a report.",
+    "staleBanner_one": "{{count}} result uses an older factor version.",
+    "staleBanner_other": "{{count}} results use an older factor version.",
+    "staleReview": "Review and recalculate",
+    "readOnly": "You can view this page but not change anything. Ask an owner for editor access.",
+    "signOut": "Sign out",
+    "theme": {
+      "light": "Switch to light theme",
+      "dark": "Switch to dark theme"
+    },
+    "nav": {
+      "label": "App",
+      "dashboard": "Dashboard",
+      "data": "Data",
+      "import": "Import",
+      "factors": "Factors",
+      "targets": "Targets",
+      "reports": "Reports",
+      "settings": "Settings"
+    },
+    "palette": {
+      "open": "Search or jump to…",
+      "title": "Command menu",
+      "description": "Add a record or go to a page",
+      "placeholder": "Type a category or a page…",
+      "empty": "Nothing matches.",
+      "add": "Add",
+      "addPrefix": "Add",
+      "goTo": "Go to"
+    },
+    "onboarding": {
+      "title": "Set up your company",
+      "intro": "A few facts about the company and where it operates. You can change all of this later in Settings.",
+      "company": "Company",
+      "name": "Company name",
+      "country": "Country",
+      "employees": "Employees",
+      "revenue": "Annual revenue",
+      "revenueHint": "Optional. Used for emissions per million of revenue.",
+      "currency": "Currency",
+      "reportingYear": "Reporting year",
+      "baseYear": "Base year",
+      "baseYearHint": "The year you compare against, usually your first full year of data.",
+      "sites": "Sites",
+      "sitesHint": "Each office, plant or warehouse. Electricity is calculated with the grid factor of the site's country.",
+      "siteName": "Site {{n}} name",
+      "siteCountry": "Country",
+      "addSite": "Add a site",
+      "removeSite": "Remove {{name}}",
+      "submit": "Create company"
+    },
+    "checklist": {
+      "title": "Getting to a complete year",
+      "complete": "Every month filled in (now {{share}})",
+      "electricity": "Electricity for every site",
+      "heating": "Heating fuels",
+      "travel": "Business travel",
+      "commuting": "Employee commuting",
+      "target": "A reduction target"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "intro": "Your footprint for {{year}}. Every figure opens to show how it was calculated.",
+      "emptyTitle": "No data yet",
+      "emptyBody": "Add your first bill, or import a spreadsheet, and the dashboard fills in.",
+      "totals": "Totals",
+      "total": "Total footprint {{year}}",
+      "scope2": "Scope 2 method",
+      "lastYear": "Compared with {{year}}",
+      "noPrev": "No earlier year to compare with.",
+      "up": "{{pct}} more than {{prev}}",
+      "down": "{{pct}} less than {{prev}}",
+      "perEmployee": "Per employee",
+      "employees": "Employees",
+      "perRevenue": "Per million {{currency}} revenue",
+      "millions": "million {{currency}}",
+      "byScope": "By scope",
+      "ofTotal": "of total",
+      "monthly": "Month by month",
+      "largest": "Largest sources",
+      "bySite": "By site",
+      "siteTotal": "Site total",
+      "completeness": "Completeness",
+      "completenessIntro": "Which months have data for each site and category. {{share}} of the expected months are filled in.",
+      "missing": "Missing",
+      "quality": "Data quality",
+      "qualityStatement": "{{measured}} of this footprint comes from measured data, {{calculated}} from calculated data and {{estimated}} from estimates."
+    },
+    "data": {
+      "title": "Data",
+      "intro": "Every activity record behind your footprint. Filter, open a record to change it, or export.",
+      "filters": "Filters",
+      "year": "Year",
+      "period": "Period",
+      "count_one": "{{count}} record",
+      "count_other": "{{count}} records",
+      "filteredByFigure_one": "Showing the {{count}} record behind a figure.",
+      "filteredByFigure_other": "Showing the {{count}} records behind a figure.",
+      "clearFilter": "Show all records",
+      "stale": "Older factor",
+      "exportActivities": "Export records (CSV)",
+      "exportResults": "Export results (CSV)",
+      "emptyTitle": "No records yet",
+      "emptyBody": "Add a bill or import a spreadsheet to start.",
+      "noMatchTitle": "No records match",
+      "noMatchBody": "Change or clear the filters."
+    },
+    "entry": {
+      "newTitle": "Add a record",
+      "editTitle": "Edit record",
+      "intro": "One bill, trip or period of use. The preview shows the result and the factor before you save.",
+      "category": "Category",
+      "site": "Site",
+      "quantity": "Quantity",
+      "quantityHint": "As shown on the bill or in your records.",
+      "unit": "Unit",
+      "from": "From",
+      "to": "To",
+      "quality": "Data quality",
+      "region": "Country where it happened",
+      "chooseCountry": "Choose a country",
+      "notes": "Notes",
+      "evidence": "Evidence",
+      "evidenceHint": "PDF, image or CSV, up to 10 MB.",
+      "evidenceDemo": "Uploads are switched off in the demo.",
+      "openEvidence": "Open evidence",
+      "preview": "Result",
+      "previewEmpty": "Enter a quantity to see the result.",
+      "noFactor": "No factor in the library matches this category, unit and country.",
+      "noSites": "Add a site in Settings first.",
+      "notFound": "This record does not exist or you cannot see it.",
+      "saved": "Record saved",
+      "updated": "Record updated",
+      "deleted": "Record deleted",
+      "deleteTitle": "Delete {{name}}?",
+      "deleteBody": "The record and its results are removed from the footprint. The audit trail keeps a copy of what was deleted.",
+      "deleteConfirm": "Delete {{name}}"
+    },
+    "audit": {
+      "title": "History",
+      "empty": "No changes recorded yet.",
+      "insert": "Created",
+      "update": "Changed",
+      "delete": "Deleted",
+      "by": "by {{id}}",
+      "system": "the system"
+    },
+    "import": {
+      "title": "Import a spreadsheet",
+      "intro": "Upload a CSV file, match its columns, check the preview, then import. Nothing is saved until the last step.",
+      "template": "Download the template",
+      "step1": "1. Choose a file",
+      "step1Hint": "One row per record. Use your site names exactly as in Settings: {{sites}}.",
+      "file": "CSV file",
+      "fileError": "The file could not be read. Save it as CSV (UTF-8) and try again.",
+      "empty": "The file has no data rows.",
+      "step2": "2. Match the columns",
+      "step2Hint": "{{file}}: {{count}} rows. Pick the column that holds each field.",
+      "notInFile": "Not in the file",
+      "mapRequired": "Match every required field to continue.",
+      "decimal": "Decimal separator",
+      "decimalAuto": "Detect",
+      "decimalComma": "Comma (1.234,5)",
+      "decimalPoint": "Point (1,234.5)",
+      "step3": "3. Check and import",
+      "ready_one": "{{count}} row ready to import",
+      "ready_other": "{{count}} rows ready to import",
+      "errors_one": "{{count}} row has problems",
+      "errors_other": "{{count}} rows have problems",
+      "duplicates_one": "{{count}} duplicate will be skipped",
+      "duplicates_other": "{{count}} duplicates will be skipped",
+      "errorTable": "Rows with problems",
+      "duplicateLines": "Duplicates",
+      "line": "Line",
+      "problem": "Problem",
+      "submit_one": "Import {{count}} row",
+      "submit_other": "Import {{count}} rows",
+      "done": "Imported {{imported}} records, skipped {{skipped}}.",
+      "doneToast_one": "{{count}} record imported",
+      "doneToast_other": "{{count}} records imported",
+      "seeData": "See the data",
+      "fields": {
+        "site": "Site",
+        "category": "Category",
+        "quantity": "Quantity",
+        "unit": "Unit",
+        "period_start": "Period start",
+        "period_end": "Period end",
+        "quality": "Data quality",
+        "region": "Country",
+        "notes": "Notes"
+      },
+      "problems": {
+        "site": "Unknown site.",
+        "site_id": "Unknown site.",
+        "category": "Unknown category.",
+        "quantity": "Quantity is not a number of zero or more.",
+        "unit": "Unit does not fit the category.",
+        "period_start": "Start date is not a date.",
+        "period_end": "End date is missing or before the start.",
+        "quality": "Quality must be measured, calculated or estimated.",
+        "region": "Country code is missing or unknown.",
+        "notes": "Notes are too long.",
+        "factor": "No factor matches this row."
+      },
+      "dup": {
+        "file": "Repeats an earlier line in this file",
+        "existing": "Already imported"
+      }
+    },
+    "factors": {
+      "title": "Emission factors",
+      "intro": "Every factor with its source, year, licence and version. Factors are never edited in place: a change makes a new version, and results that used the old one are flagged.",
+      "count_one": "{{count}} factor",
+      "count_other": "{{count}} factors",
+      "allVersions": "Show older versions",
+      "inUse": "In use",
+      "none": "No factors match.",
+      "open": "Open",
+      "yours": "Your company",
+      "companyOwn": "Company-specific factor",
+      "region": "Region",
+      "year": "Year",
+      "method": "Method",
+      "methodHint": "Market-based is for a factor from your electricity supplier.",
+      "valueShort": "kg CO₂e per unit",
+      "value": "kg CO₂e per {{unit}}",
+      "versionShort": "Version",
+      "versions": "Versions",
+      "source": "Source",
+      "sourceHint": "Name of the document or dataset the value comes from.",
+      "sourceRequired": "Every factor needs a source.",
+      "url": "Source link",
+      "licence": "Licence",
+      "ref": "Reference in the source",
+      "retrieved": "Retrieved",
+      "addOverride": "Add a company factor",
+      "overrideIntro": "Use a factor from your own supplier or a better source. It applies only to your company and keeps its source.",
+      "newVersion": "New version",
+      "newVersionHint": "Saving makes a new version. The old one stays, and results that used it are flagged for recalculation.",
+      "saveOverride": "Save factor",
+      "saveVersion": "Save new version",
+      "saved": "Factor saved"
+    },
+    "recalc": {
+      "title": "Recalculate",
+      "intro": "These results use a factor that now has a newer version. Check the difference, then apply it.",
+      "emptyTitle": "Everything is up to date",
+      "emptyBody": "No result uses an older factor version.",
+      "factor": "Factor",
+      "before": "Before",
+      "after": "After",
+      "summary": "{{count}} results: {{before}} t CO₂e now, {{after}} t CO₂e after recalculation.",
+      "apply_one": "Recalculate {{count}} result",
+      "apply_other": "Recalculate {{count}} results",
+      "applied_one": "{{count}} result recalculated",
+      "applied_other": "{{count}} results recalculated",
+      "snapshots": "Reports you already shared keep their frozen numbers."
+    },
+    "targets": {
+      "title": "Targets",
+      "intro": "A reduction target with a straight-line path from the base year, and the plan to get there.",
+      "target": "Target",
+      "baseYear": "Base year",
+      "targetYear": "Target year",
+      "reduction": "Reduction",
+      "scopes": "Scopes covered",
+      "scopes12": "Scopes 1 and 2",
+      "scopes123": "Scopes 1, 2 and 3",
+      "set": "Set target",
+      "update": "Update target",
+      "saved": "Target saved",
+      "invalid": "Enter a reduction between 0 and 100 % and a target year after the base year.",
+      "ownerOnly": "No target set yet. Only an owner can set one.",
+      "statement": "Reduce {{scopes}} emissions by {{pct}} from {{base}} to {{year}}.",
+      "onTrack": "On track in {{year}}.",
+      "offTrack": "Above the path in {{year}}.",
+      "noData": "Add data for a year after the base year to see progress.",
+      "disclaimer": "A straight line between the base year and the target. It has not been validated by any outside body.",
+      "chart": "Path to the target"
+    },
+    "plan": {
+      "title": "Reduction plan",
+      "summary": "Open actions are expected to save {{saving}} t CO₂e a year.",
+      "add": "Add an action",
+      "action": "Action",
+      "saving": "Expected saving",
+      "cost": "Cost ({{currency}})",
+      "costShort": "Cost",
+      "owner": "Owner",
+      "due": "Due",
+      "status": "Status",
+      "statusFor": "Status of {{title}}",
+      "statuses": {
+        "planned": "Planned",
+        "in_progress": "In progress",
+        "done": "Done"
+      },
+      "remove": "Remove {{title}}",
+      "removed": "Removed {{title}}",
+      "emptyTitle": "No actions yet",
+      "emptyBody": "List what you will change, such as a supplier switch or a travel policy, with the saving you expect."
+    },
+    "reports": {
+      "title": "Reports",
+      "intro": "Choose a year, a language and the sections. Print it, or share a frozen copy by link.",
+      "print": "Print or save as PDF",
+      "year": "Year",
+      "language": "Report language",
+      "languageHint": "Independent of the language you use the app in.",
+      "sections": "Sections",
+      "section": {
+        "summary": "Summary",
+        "scopes": "Scopes and categories",
+        "sites": "Sites",
+        "trend": "Monthly trend",
+        "target": "Target",
+        "plan": "Reduction plan",
+        "methodology": "Methodology"
+      },
+      "previewNote": "Preview. Footnotes and sources are always included.",
+      "emptyTitle": "Nothing to report yet",
+      "emptyBody": "Add data first; the report is built from it.",
+      "links": "Share links",
+      "linksIntro": "A share link shows a frozen copy of the report as it is now. Later changes do not affect it. Links expire, and you can revoke them at any time.",
+      "expires": "Expires after",
+      "days_one": "{{count}} day",
+      "days_other": "{{count}} days",
+      "share": "Create share link",
+      "copied": "Link copied",
+      "copy": "Copy link",
+      "revoke": "Revoke",
+      "revoked": "Link revoked",
+      "created": "Created",
+      "expiresOn": "Expires",
+      "status": "Status",
+      "statuses": {
+        "active": "Active",
+        "expired": "Expired",
+        "revoked": "Revoked"
+      },
+      "linkActions": "Actions"
+    },
+    "settings": {
+      "title": "Settings",
+      "company": "Company",
+      "sites": "Sites",
+      "team": "Team",
+      "account": "Account",
+      "ownerOnly": "Only an owner can change company details.",
+      "site": "Site",
+      "records": "Records",
+      "addSite": "Add site",
+      "removeSite": "Delete {{name}}",
+      "removeSiteBody_one": "This also deletes the site's {{count}} record and its results. The audit trail keeps a copy.",
+      "removeSiteBody_other": "This also deletes the site's {{count}} records and their results. The audit trail keeps a copy.",
+      "siteRemoved": "{{name}} deleted",
+      "member": "Member",
+      "you": "you",
+      "role": "Role",
+      "roleFor": "Role of {{name}}",
+      "roles": {
+        "viewer": "Viewer",
+        "editor": "Editor",
+        "owner": "Owner"
+      },
+      "rolesHelp": "Viewers can see everything. Editors can also add and change records, factors' use and the plan. Owners can also change the company, sites, team, target and share links.",
+      "removeMember": "Remove {{name}}",
+      "removeMemberBody": "They lose access to this company straight away. Their past changes stay in the audit trail.",
+      "invites": "Invitations",
+      "invitesHelp": "Create an invitation link and send it yourself. Each link works once and expires after 14 days.",
+      "inviteEmail": "Email (optional, for your reference)",
+      "createInvite": "Create invitation link",
+      "anyone": "Anyone with the link",
+      "expires": "expires {{date}}",
+      "demoVisitor": "Demo visitor",
+      "profile": "Profile",
+      "theme": "Theme",
+      "themes": {
+        "system": "Match my device",
+        "light": "Light",
+        "dark": "Dark"
+      },
+      "themeNote": "Remembered across visits only if you allow preference storage in Cookie settings.",
+      "export": "Export my data",
+      "exportHelp": "Download your account and every company you belong to as one JSON file.",
+      "exportButton": "Download JSON",
+      "delete": "Delete account",
+      "deleteHelp": "Deletes your account. Companies where you are the only owner are deleted with all their data and files. This cannot be undone.",
+      "deleteButton": "Delete my account",
+      "deleteTitle": "Delete your account?",
+      "deleteBody": "Your account, and every company where you are the only owner, will be deleted permanently, including records, reports, share links and evidence files. This cannot be undone.",
+      "deleteType": "Type {{word}} to confirm",
+      "deleteWord": "DELETE",
+      "deleteConfirm": "Delete permanently",
+      "deleted": "Your account has been deleted."
+    }
+  },
+  "categories": {
+    "natural_gas": "Natural gas",
+    "heating_oil": "Heating oil",
+    "lpg": "LPG",
+    "fleet_diesel": "Company vehicles (diesel)",
+    "fleet_petrol": "Company vehicles (petrol)",
+    "electricity": "Electricity",
+    "district_heating": "District heating",
+    "air_domestic": "Flights (domestic)",
+    "air_short_haul": "Flights (short haul)",
+    "air_long_haul": "Flights (long haul)",
+    "rail": "Rail (national)",
+    "rail_international": "Rail (international)",
+    "car_travel": "Business travel by car",
+    "hotel_nights": "Hotel nights",
+    "commute_car": "Commuting by car",
+    "commute_bus": "Commuting by bus",
+    "commute_rail": "Commuting by rail"
+  },
+  "units": {
+    "kWh": "kWh",
+    "MWh": "MWh",
+    "GJ": "GJ",
+    "m3": "m³",
+    "litres": "litres",
+    "kg": "kg",
+    "tonnes": "tonnes",
+    "pkm": "passenger-km",
+    "pmiles": "passenger-miles",
+    "km": "km",
+    "miles": "miles",
+    "room-nights": "room-nights",
+    "kgCO2e": "kg CO₂e",
+    "tCO2e": "t CO₂e",
+    "tCO2ePerYear": "t CO₂e a year",
+    "kgPer": "kg CO₂e per {{unit}}"
+  },
+  "scopes": {
+    "1": "Scope 1",
+    "2": "Scope 2",
+    "3": "Scope 3",
+    "desc1": "Fuels burned on site and in company vehicles",
+    "desc2": "Purchased electricity and heat",
+    "desc3": "Business travel, hotel nights and commuting"
+  },
+  "methods": {
+    "location": "Location-based",
+    "market": "Market-based"
+  },
+  "quality": {
+    "measured": "Measured",
+    "calculated": "Calculated",
+    "estimated": "Estimated",
+    "hint": {
+      "measured": "Read from a meter, bill or ticket.",
+      "calculated": "Worked out from other figures, such as distance from addresses.",
+      "estimated": "A reasoned guess, for example from last year or a similar site."
+    }
+  },
+  "notes": {
+    "region_fallback": "No factor for this country in the library, so the UK factor was used.",
+    "market_fallback": "No supplier factor entered, so the grid average was used for the market-based figure."
+  },
+  "cited": {
+    "open": "Show how this number was calculated",
+    "working": "Working",
+    "factor": "Open factor",
+    "version": "v{{v}}",
+    "records_one": "{{count}} record",
+    "records_other": "{{count}} records",
+    "seeRecords": "See the records",
+    "more_one": "and {{count}} more factor",
+    "more_other": "and {{count}} more factors",
+    "sample": "SAMPLE factor, not from a published dataset",
+    "noData": "No data"
+  },
+  "charts": {
+    "viewTable": "View as table",
+    "viewChart": "View as chart",
+    "month": "Month",
+    "year": "Year",
+    "monthlySummary": "The highest month was {{month}} with {{value}} t CO₂e.",
+    "largestSummary": "The largest source is {{category}}, {{share}} of the total.",
+    "targetPath": "Target path",
+    "actual": "Actual",
+    "projected": "With planned actions",
+    "targetSummary": "From {{base}} t CO₂e in the base year to {{target}} t CO₂e by {{year}}. With the planned actions: {{projected}} t CO₂e."
+  },
+  "validation": {
+    "required": "This field is required.",
+    "number": "Enter a number.",
+    "quantity": "Enter a quantity of zero or more.",
+    "period": "The end date must be on or after the start date.",
+    "region": "Choose the country where this happened.",
+    "evidence": "Use a PDF, image or CSV file up to 10 MB."
+  },
+  "report": {
+    "title": "Carbon footprint {{year}}",
+    "generated": "Generated on {{date}}",
+    "demo": "Demo company with generated data. Not a real company's footprint.",
+    "sample": "This report contains SAMPLE factors that are not from a published dataset. Do not rely on it.",
+    "summary": "Summary",
+    "summaryText": "In {{year}} the company emitted {{location}} (location-based). With the market-based method for electricity, the total is {{market}}.",
+    "up": "That is {{pct}} more than in {{year}}.",
+    "down": "That is {{pct}} less than in {{year}}.",
+    "perEmployee": "Per employee",
+    "perRevenue": "Per million {{currency}} revenue",
+    "completeness": "Months with data",
+    "scopes": "Scopes and categories",
+    "scope": "Scope",
+    "share": "Share",
+    "byCategory": "By category",
+    "category": "Category",
+    "sites": "Sites",
+    "site": "Site",
+    "country": "Country",
+    "trend": "Monthly trend",
+    "month": "Month",
+    "trendSummary": "Monthly emissions stacked by scope. The highest month was {{month}} with {{max}} t CO₂e.",
+    "target": "Target",
+    "targetText": "The company aims to reduce emissions in scopes {{scopes}} by {{pct}} from {{base}} to {{year}}: from {{baseKg}} to {{targetKg}}.",
+    "onTrack": "In {{year}} emissions were {{kg}}, at or below the straight-line path of {{path}}.",
+    "offTrack": "In {{year}} emissions were {{kg}}, above the straight-line path of {{path}}.",
+    "targetNote": "The path is a straight line between the base year and the target year. It has not been validated by any outside body.",
+    "plan": "Reduction plan",
+    "action": "Action",
+    "saving": "Expected saving a year",
+    "status": "Status",
+    "methodology": "Methodology",
+    "method": {
+      "boundary": "This report follows the scope structure of the GHG Protocol. Scope 1 covers fuels burned on site and in company vehicles. Scope 2 covers purchased electricity and district heating. Scope 3 covers business travel, hotel nights and employee commuting; other Scope 3 categories are not included.",
+      "scope2": "Scope 2 is reported two ways. Location-based figures use the average grid factor of the country where the electricity was used. Market-based figures use the company's supplier factor where one was entered, and otherwise the grid average, as stated in the footnotes.",
+      "allocation": "Records that span several months are spread over those months in proportion to the number of days. Results are stored unrounded and rounded only for display, so totals can differ from the sum of rounded rows.",
+      "quality": "Of the location-based total, {{measured}} comes from measured data, {{calculated}} from calculated data and {{estimated}} from estimates.",
+      "factors": "Electricity factors for EU countries, Norway, Switzerland and Iceland come from Ember's yearly electricity data (lifecycle emissions intensity of generation). Other factors, and electricity in the UK, come from the UK Government GHG Conversion Factors for Company Reporting. Each footnote names the factor, its version and its source."
+    },
+    "footnotes": "Footnotes",
+    "seeNotes": "See footnotes {{notes}}",
+    "sourceLine": "Source: {{source}}, factor version {{version}}.",
+    "licence": "Licence: {{licence}}.",
+    "sampleFactor": "SAMPLE factor, not from a published dataset.",
+    "sources": "Sources",
+    "footer": "Made with Footnote. This report is a frozen copy made on {{date}}; later changes to the data do not change it."
+  },
+  "shared": {
+    "title": "Shared report",
+    "invalidTitle": "This link is no longer valid",
+    "invalidBody": "The link has expired or was revoked by the company that shared it. Ask them for a new one.",
+    "home": "Go to Footnote",
+    "frozen": "A frozen copy, shared read-only. It does not change when the company's data changes."
+  }
+}

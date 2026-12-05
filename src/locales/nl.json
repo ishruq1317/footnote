@@ -1,0 +1,1052 @@
+{
+  "nav": {
+    "main": "Hoofdmenu",
+    "menu": "Menu",
+    "how": "Hoe het werkt",
+    "pricing": "Prijzen",
+    "faq": "Veelgestelde vragen",
+    "signIn": "Inloggen",
+    "start": "Gratis starten",
+    "openApp": "Open de app"
+  },
+  "footer": {
+    "label": "Voettekst van de site",
+    "privacy": "Privacy",
+    "terms": "Voorwaarden",
+    "imprint": "Colofon",
+    "cookieSettings": "Cookie-instellingen",
+    "cookiePolicy": "Cookiebeleid"
+  },
+  "common": {
+    "all": "Alle",
+    "cancel": "Annuleren",
+    "close": "Sluiten",
+    "delete": "Verwijderen",
+    "done": "Klaar",
+    "todo": "Te doen",
+    "language": "Taal",
+    "loading": "Laden…",
+    "next": "Volgende",
+    "previous": "Vorige",
+    "pageOf": "Pagina {{n}} van {{total}}",
+    "save": "Opslaan",
+    "saved": "Opgeslagen",
+    "undo": "Ongedaan maken"
+  },
+  "hero": {
+    "figureLabel": "Voorbeeld van een voetafdruk",
+    "figureCaption": "Voorbeeld: 48.200 kWh gas en 36.500 kWh elektriciteit bij een kantoor in het Verenigd Koninkrijk in 2026. Beweeg de muis over het getal, tik erop of selecteer het om te zien hoe het is berekend."
+  },
+  "landing": {
+    "metaTitle": "CO₂-boekhouding waarbij elk getal zijn bron noemt",
+    "eyebrow": "CO₂-boekhouding voor kleine bedrijven",
+    "title": "Elk getal noemt zijn bron.",
+    "lead": "Footnote maakt van je energierekeningen, zakelijke reizen en woon-werkverkeer een CO₂-voetafdruk die je kunt verantwoorden. Elk cijfer laat zijn berekening zien: hoeveelheid × factor = resultaat, met bron, jaar en versie.",
+    "ctaSignup": "Maak een gratis account",
+    "ctaDemo": "Bekijk de demo",
+    "why": {
+      "title": "Waarom voetnoten",
+      "copied": {
+        "title": "Getallen worden overgenomen",
+        "body": "Een voetafdruk belandt in aanbestedingen, jaarverslagen en vragenlijsten van klanten. Wie hem leest, moet kunnen nagaan waar hij vandaan komt."
+      },
+      "trail": {
+        "title": "Het spoor blijft erbij",
+        "body": "Elk resultaat bewaart het record waarvan het afkomstig is en de exacte factorversie die is gebruikt. Pas je een record aan, dan toont de geschiedenis wie wat wanneer heeft gewijzigd."
+      },
+      "reproduce": {
+        "title": "Iedereen kan het narekenen",
+        "body": "Factoren komen uit gepubliceerde, gelicentieerde datasets en worden nooit uit het hoofd ingevoerd. De berekening is gewone vermenigvuldiging, dus een auditor kan hem met een rekenmachine overdoen."
+      }
+    },
+    "how": {
+      "title": "Hoe het werkt",
+      "add": {
+        "title": "Voer in wat je hebt verbruikt",
+        "body": "Typ een rekening in of importeer een spreadsheet: elektriciteit, verwarming, voertuigen, zakelijke reizen, hotelnachten en woon-werkverkeer."
+      },
+      "see": {
+        "title": "Zie waar het vandaan komt",
+        "body": "Het dashboard verdeelt de voetafdruk per scope, categorie, locatie en maand en laat zien welke maanden nog ontbreken."
+      },
+      "send": {
+        "title": "Verstuur een rapport dat je kunt verantwoorden",
+        "body": "Maak een rapport in een van zes talen, met voetnoten en bronnen. Print het, of deel een bevroren link met alleen leesrechten die verloopt."
+      }
+    },
+    "features": {
+      "title": "Wat zit erin",
+      "cited": {
+        "title": "Getallen met bronvermelding",
+        "body": "Beweeg de muis over een cijfer, tik erop of selecteer het om de berekening te openen en door te gaan naar de factor of de records erachter.",
+        "alt": "Een totaal met geopende berekening: hoeveelheid maal factor is gelijk aan resultaat, met bron en versie."
+      },
+      "entry": {
+        "title": "Snel invoeren",
+        "body": "Eén formulier voor elke categorie, met een live voorbeeld van het resultaat en de factor die wordt gebruikt.",
+        "alt": "Het activiteitenformulier met een live voorbeeld van de berekende emissies."
+      },
+      "import": {
+        "title": "CSV-import",
+        "body": "Koppel je kolommen, bekijk een voorbeeld van de rijen, zie fouten per regelnummer en sla duplicaten over.",
+        "alt": "Het importvoorbeeld met rijen en fouten per regelnummer."
+      },
+      "dashboard": {
+        "title": "Dashboard",
+        "body": "Jaar op jaar, per scope, categorie en locatie, een maandelijkse trend, intensiteitscijfers en een volledigheidsoverzicht.",
+        "alt": "Het dashboard met totalen, een maandgrafiek gestapeld per scope en een volledigheidsoverzicht."
+      },
+      "targets": {
+        "title": "Doelen en plan",
+        "body": "Stel een reductiedoel in, zie het lineaire pad ernaartoe en volg de acties die je er moeten brengen.",
+        "alt": "Een doelgrafiek met het lineaire pad, de werkelijke jaren en de prognose."
+      },
+      "report": {
+        "title": "Rapporten",
+        "body": "A4-printlayout met genummerde voetnoten en een bronnenlijst, in een taal die los staat van je interface.",
+        "alt": "Een afgedrukte rapportpagina met voetnootnummers naast elk cijfer."
+      }
+    },
+    "sample": {
+      "title": "Een voorbeeldrapport",
+      "body": "Vier pagina's uit een rapport op basis van de gegenereerde gegevens van het demobedrijf. Het bedrijf en de cijfers zijn fictief.",
+      "prev": "Vorige pagina",
+      "next": "Volgende pagina",
+      "page": "Pagina {{n}} van {{total}}",
+      "pageAlt": "Voorbeeldrapport, pagina {{n}} van {{total}}"
+    },
+    "final": {
+      "title": "Bekijk het eerst met realistische gegevens",
+      "body": "De demo opent een privékopie van een fictief bedrijf. Pas gerust alles aan; na 24 uur wordt het verwijderd."
+    }
+  },
+  "pricing": {
+    "title": "Prijzen",
+    "example": "Voorbeeldprijzen ter illustratie, geen aanbod. Footnote biedt nog geen betaalde abonnementen aan.",
+    "perYear": "per jaar",
+    "sites_one": "{{count}} locatie",
+    "sites_other": "Tot {{count}} locaties",
+    "cta": "Gratis starten",
+    "plans": {
+      "single": {
+        "name": "Eén locatie",
+        "features": [
+          "Alle categorieën en de volledige factorenbibliotheek",
+          "Rapporten in zes talen",
+          "Deellinks en CSV-exports",
+          "Tot 3 teamleden"
+        ]
+      },
+      "growing": {
+        "name": "Groeiend",
+        "features": [
+          "Alles uit Eén locatie",
+          "Bedrijfseigen factorversies",
+          "Tot 10 teamleden",
+          "Doelen en reductieplan"
+        ]
+      },
+      "multi": {
+        "name": "Meerdere locaties",
+        "features": [
+          "Alles uit Groeiend",
+          "Onbeperkt aantal teamleden",
+          "Rapporten per locatie",
+          "Voorrangsondersteuning"
+        ]
+      }
+    }
+  },
+  "faq": {
+    "title": "Vragen en antwoorden",
+    "items": {
+      "what": {
+        "q": "Wat meet Footnote?",
+        "a": "Scope 1 (brandstoffen die je verbrandt en bedrijfsvoertuigen), Scope 2 (elektriciteit en stadsverwarming) en de onderdelen van Scope 3 die de meeste kleine bedrijven kunnen meten: zakelijke reizen, hotelnachten en woon-werkverkeer van medewerkers. Footnote volgt de scopestructuur van het GHG Protocol."
+      },
+      "factors": {
+        "q": "Waar komen de emissiefactoren vandaan?",
+        "a": "Uit gepubliceerde datasets, die met een script worden geïmporteerd en nooit met de hand worden ingevoerd: de UK Government GHG Conversion Factors for Company Reporting (DESNZ, Open Government Licence v3.0) en, voor elektriciteit in EU-landen, Noorwegen, Zwitserland en IJsland, de jaarlijkse elektriciteitsdata van Ember (CC BY 4.0). Elke factorrij vermeldt bron, jaar, licentie en versie."
+      },
+      "claims": {
+        "q": "Is Footnote gecertificeerd?",
+        "a": "Nee. Footnote is door niemand gecertificeerd en maakt je rapport niet conform enige wet of norm. Footnote volgt de scopestructuur van het GHG Protocol en toont zijn berekening, zodat jij, je klanten of een auditor elk cijfer kunnen controleren."
+      },
+      "methods": {
+        "q": "Waarom zijn er twee elektriciteitscijfers?",
+        "a": "Scope 2 wordt op twee manieren gerapporteerd. Locatiegebaseerd gebruikt de gemiddelde netfactor van de plek waar de elektriciteit is gebruikt. Marktgebaseerd gebruikt de factor uit je contract met de leverancier; heb je die niet ingevoerd, dan valt Footnote terug op het netgemiddelde en vermeldt dat in de voetnoot."
+      },
+      "check": {
+        "q": "Hoe kan ik een getal controleren?",
+        "a": "Beweeg de muis erover, tik erop of selecteer het. De berekening opent: hoeveelheid × factor = resultaat, met bron, jaar en versie. Van daaruit open je de factor of de records achter het cijfer."
+      },
+      "data": {
+        "q": "Waar worden mijn gegevens opgeslagen?",
+        "a": "In een Postgres-database in de EU, met beveiliging op rijniveau, zodat elk bedrijf alleen zijn eigen gegevens kan zien. Bewijsbestanden worden privé opgeslagen en zijn alleen bereikbaar via kortlevende, ondertekende links."
+      },
+      "export": {
+        "q": "Kan ik mijn gegevens meenemen?",
+        "a": "Ja. Exporteer activiteiten en resultaten op elk moment als CSV, of download alles over je account als JSON via Instellingen. Daar kun je je account ook verwijderen."
+      },
+      "demo": {
+        "q": "Wat is de demo?",
+        "a": "Een privékopie van een fictief bedrijf met gegenereerde gegevens, speciaal voor jou gemaakt wanneer je de demo opent. Niets wat je daar wijzigt, bereikt anderen, en na 24 uur wordt alles verwijderd."
+      }
+    }
+  },
+  "errors": {
+    "title": "Er is iets misgegaan",
+    "oops": "Deze pagina kon niet worden getoond",
+    "body": "Een onverwachte fout heeft deze pagina gestopt. Opnieuw laden helpt meestal. Wat je hebt opgeslagen, is niet verloren gegaan.",
+    "reload": "Opnieuw laden",
+    "home": "Naar de startpagina",
+    "notFoundTitle": "Pagina niet gevonden",
+    "notFoundBody": "Het adres is mogelijk verkeerd getypt, of de pagina is verplaatst.",
+    "generic": "Er is iets misgegaan. Probeer het opnieuw.",
+    "load": "Je gegevens konden niet worden geladen. Controleer je verbinding en laad de pagina opnieuw.",
+    "save": "Dat kon niet worden opgeslagen. Controleer je verbinding en probeer het opnieuw."
+  },
+  "legal": {
+    "templateNotice": "Sjabloon in afwachting van juridische beoordeling. Tekst tussen [HAAKJES] moet door de beheerder worden aangevuld voordat deze site met echte klanten wordt gebruikt.",
+    "privacy": {
+      "title": "Privacybeleid",
+      "updated": "Laatst bijgewerkt: [DATE]",
+      "sections": [
+        {
+          "h": "Wie is verantwoordelijk",
+          "p": [
+            "De verwerkingsverantwoordelijke voor deze website en de Footnote-applicatie is [COMPANY NAME], [ADDRESS], [EMAIL]. [Indien vereist: onze functionaris voor gegevensbescherming is bereikbaar via [DPO EMAIL].]"
+          ]
+        },
+        {
+          "h": "Wat wij verwerken",
+          "p": [
+            "Accountgegevens: je e-mailadres, een gehasht wachtwoord en het tijdstip waarop je je hebt aangemeld en voor het laatst bent ingelogd.",
+            "Bedrijfsgegevens die je invoert: bedrijfsnaam, land, aantal medewerkers, omzet, locaties, activiteitenrecords (zoals energieverbruik of reizen), doelen, acties en rapporten.",
+            "Bewijsbestanden die je uploadt, zoals rekeningen, privé opgeslagen.",
+            "Een audittrail van wijzigingen in activiteitenrecords en emissiefactoren, inclusief welk account elke wijziging heeft gedaan.",
+            "Technische gegevens die nodig zijn om de site te leveren, zoals IP-adres en browsertype in serverlogs die onze hostingproviders bijhouden."
+          ]
+        },
+        {
+          "h": "Waarom, en op welke rechtsgrond",
+          "p": [
+            "Om de dienst te leveren waarvoor je je hebt aangemeld (art. 6, lid 1, onder b AVG).",
+            "Om de dienst veilig te houden en een audittrail van wijzigingen bij te houden (art. 6, lid 1, onder f AVG, ons gerechtvaardigd belang bij een betrouwbare en traceerbare dienst).",
+            "Optionele analyse alleen als je toestemming geeft (art. 6, lid 1, onder a AVG). Je kunt je toestemming op elk moment intrekken via \"Cookie-instellingen\" in de voettekst."
+          ]
+        },
+        {
+          "h": "Verwerkers",
+          "p": [
+            "Database, authenticatie en bestandsopslag: Supabase, in een EU-regio ([REGION]). [Voeg de contracterende entiteit van Supabase en de verwerkersovereenkomst toe.]",
+            "Websitehosting: Vercel Inc. [Beschrijf de doorgegeven gegevens, de waarborgen voor doorgifte buiten de EU en de verwerkersovereenkomst.]",
+            "Lettertypen worden vanaf ons eigen domein aangeboden. De site doet geen verzoeken aan Google Fonts.",
+            "[Indien ingeschakeld: Plausible Analytics (EU), alleen na toestemming; er worden geen cookies geplaatst.]"
+          ]
+        },
+        {
+          "h": "Hoe lang wij gegevens bewaren",
+          "p": [
+            "Account- en bedrijfsgegevens: tot je je account of het bedrijf verwijdert.",
+            "Demo-omgevingen en anonieme demoaccounts: automatisch verwijderd na 24 uur.",
+            "Je toestemmingskeuze: 6 maanden, daarna vragen we het opnieuw.",
+            "[Serverlogs: zoals ingesteld door de hostingproviders; voeg hun bewaartermijnen toe.]"
+          ]
+        },
+        {
+          "h": "Jouw rechten",
+          "p": [
+            "Je kunt je gegevens inzien, corrigeren, exporteren en verwijderen. Exporteren en verwijderen kan direct in Instellingen.",
+            "Je kunt bezwaar maken tegen verwerking op basis van gerechtvaardigd belang en je toestemming op elk moment intrekken.",
+            "Je kunt een klacht indienen bij een toezichthoudende autoriteit voor gegevensbescherming, bijvoorbeeld [AUTHORITY NAME AND ADDRESS]."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Gebruiksvoorwaarden",
+      "updated": "Laatst bijgewerkt: [DATE]",
+      "sections": [
+        {
+          "h": "Wie wij zijn",
+          "p": [
+            "Deze voorwaarden zijn van toepassing op je gebruik van Footnote, geëxploiteerd door [COMPANY NAME], [ADDRESS] (\"wij\")."
+          ]
+        },
+        {
+          "h": "De dienst",
+          "p": [
+            "Footnote helpt je een CO₂-voetafdruk te berekenen uit gegevens die je invoert, met gepubliceerde emissiefactoren. Footnote volgt de scopestructuur van het GHG Protocol.",
+            "Footnote is door geen enkele instantie gecertificeerd, en het gebruik ervan maakt een rapport niet conform enige wet, regelgeving of norm. Je bent verantwoordelijk voor de gegevens die je invoert en voor hoe je de resultaten gebruikt."
+          ]
+        },
+        {
+          "h": "Je account",
+          "p": [
+            "Houd je wachtwoord veilig. Je bent verantwoordelijk voor activiteit onder je account.",
+            "Bedrijfseigenaren bepalen wie de gegevens van hun bedrijf kan zien en wijzigen."
+          ]
+        },
+        {
+          "h": "Toegestaan gebruik",
+          "p": [
+            "Gebruik de dienst niet om de wet te overtreden, malware te uploaden of te proberen bij de gegevens van andere bedrijven te komen."
+          ]
+        },
+        {
+          "h": "Licenties van emissiefactoren",
+          "p": [
+            "Factoren worden weergegeven onder hun licenties, die naast elke factor staan: de Open Government Licence v3.0 voor de omrekenfactoren van de Britse overheid en CC BY 4.0 voor Ember-data."
+          ]
+        },
+        {
+          "h": "Aansprakelijkheid",
+          "p": [
+            "[Beperking van aansprakelijkheid, op te stellen volgens het toepasselijke recht.]"
+          ]
+        },
+        {
+          "h": "Wijzigingen en beëindiging",
+          "p": [
+            "[Hoe wijzigingen in deze voorwaarden worden aangekondigd, opzegtermijnen en wat er met gegevens gebeurt wanneer een account eindigt.]"
+          ]
+        },
+        {
+          "h": "Toepasselijk recht",
+          "p": [
+            "[Toepasselijk recht en bevoegde rechter.]"
+          ]
+        }
+      ]
+    },
+    "imprint": {
+      "title": "Colofon",
+      "updated": "Laatst bijgewerkt: [DATE]",
+      "sections": [
+        {
+          "h": "Exploitant",
+          "p": [
+            "[COMPANY NAME]",
+            "[STREET AND NUMBER]",
+            "[POSTCODE AND CITY], [COUNTRY]"
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "E-mail: [EMAIL]",
+            "[Telefoon: [PHONE]]"
+          ]
+        },
+        {
+          "h": "Registratie",
+          "p": [
+            "[Handelsregister en inschrijvingsnummer]",
+            "[btw-identificatienummer]",
+            "Vertegenwoordigd door: [NAME OF LEGAL REPRESENTATIVE]"
+          ]
+        },
+        {
+          "h": "Verantwoordelijk voor de inhoud",
+          "p": [
+            "[NAME, ADDRESS]"
+          ]
+        }
+      ]
+    }
+  },
+  "cookiePolicy": {
+    "title": "Cookiebeleid",
+    "version": "Toestemmingsversie {{v}}. Deze lijst wordt gegenereerd uit dezelfde configuratie als de toestemmingsbanner.",
+    "intro": "Footnote slaat alleen op wat nodig is om te werken en vraagt het eerst voordat er iets anders wordt opgeslagen. Optionele opslag begint pas nadat je akkoord gaat, en je kunt je keuze op elk moment wijzigen.",
+    "kind": "Type",
+    "kinds": {
+      "cookie": "Cookie",
+      "localStorage": "Lokale opslag",
+      "sessionStorage": "Sessieopslag"
+    }
+  },
+  "consent": {
+    "title": "Je privacykeuzes",
+    "description": "Footnote gebruikt opslag die strikt noodzakelijk is om je in te loggen en je taal te onthouden. Met jouw toestemming onthoudt het ook weergavevoorkeuren en telt het paginaweergaven anoniem waar analyse is ingeschakeld. Er wordt niets optioneels opgeslagen voordat je kiest.",
+    "language": "Taal",
+    "acceptAll": "Alles accepteren",
+    "rejectAll": "Alles weigeren",
+    "customise": "Aanpassen",
+    "closeReject": "Sluiten en optionele opslag weigeren",
+    "close": "Sluiten",
+    "save": "Mijn keuzes opslaan",
+    "prefsTitle": "Privacykeuzes aanpassen",
+    "prefsIntro": "Kies welke optionele opslag Footnote mag gebruiken. Noodzakelijke opslag kan niet worden uitgeschakeld, omdat de site zonder niet werkt.",
+    "table": {
+      "name": "Naam",
+      "purpose": "Doel",
+      "provider": "Aanbieder",
+      "lifetime": "Bewaard voor"
+    },
+    "purposes": {
+      "consent": "Onthoudt je privacykeuzes.",
+      "session": "Houdt je ingelogd.",
+      "security": "Beschermt het inlogproces (PKCE code verifier).",
+      "language": "Onthoudt de taal die je hebt gekozen.",
+      "preferences": "Onthoudt je thema, geselecteerde bedrijf, jaar, locatie en Scope 2-methode.",
+      "analytics": "Telt paginaweergaven zonder cookies of persoonlijke profielen."
+    },
+    "lifetimes": {
+      "months6": "6 maanden",
+      "untilSignOut": "Tot je uitlogt",
+      "untilChanged": "Tot je het wijzigt",
+      "session": "Tot het tabblad wordt gesloten"
+    },
+    "categories": {
+      "necessary": {
+        "title": "Strikt noodzakelijk",
+        "description": "Nodig om in te loggen, het inloggen te beveiligen, je taal te onthouden en deze keuzes te onthouden."
+      },
+      "preferences": {
+        "title": "Voorkeuren",
+        "description": "Onthoudt weergavekeuzes zoals de donkere modus en het jaar dat je het laatst bekeek, zodat ze een herlaadbeurt overleven."
+      },
+      "analytics": {
+        "title": "Analyse",
+        "description": "Anonieme aantallen paginaweergaven die ons helpen zien welke pagina's worden gebruikt. Geen cookies, geen tracking tussen sites."
+      }
+    }
+  },
+  "auth": {
+    "promise": "Elk getal noemt zijn bron.",
+    "demo": "Bekijk de demo",
+    "demoHint": "Zonder aanmelding. Een privékopie van een fictief bedrijf, na 24 uur verwijderd.",
+    "or": "of",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "newPassword": "Nieuw wachtwoord",
+    "passwordHint": "Minstens 10 tekens. Een paar losse woorden werkt goed.",
+    "showPassword": "Wachtwoord tonen",
+    "hidePassword": "Wachtwoord verbergen",
+    "capsLock": "Caps Lock staat aan",
+    "forgot": "Wachtwoord vergeten?",
+    "magic": "Mail me een inloglink",
+    "magicSent": "Als er een account bestaat voor dat adres, is er een inloglink onderweg.",
+    "google": "Doorgaan met Google",
+    "notConfigured": "De backend is voor deze omgeving niet geconfigureerd, dus inloggen is niet mogelijk.",
+    "backToLogin": "Terug naar inloggen",
+    "strength": {
+      "tooShort": "Te kort",
+      "weak": "Zwak",
+      "fair": "Redelijk",
+      "good": "Goed",
+      "strong": "Sterk"
+    },
+    "errors": {
+      "email": "Voer een e-mailadres in, zoals naam@bedrijf.nl.",
+      "passwordRequired": "Voer je wachtwoord in.",
+      "passwordLength": "Gebruik minstens 10 tekens.",
+      "weak": "Dit wachtwoord is makkelijk te raden. Voeg nog een of twee woorden toe.",
+      "invalid": "Dat e-mailadres en wachtwoord horen niet bij een account.",
+      "rateLimit": "Te veel pogingen. Wacht een minuut en probeer het opnieuw.",
+      "signup": "Het account kon niet worden aangemaakt. Probeer het opnieuw, of log in als je er al een hebt.",
+      "terms": "Accepteer de voorwaarden en het privacybeleid om door te gaan.",
+      "demo": "De demo kon niet worden gestart. Probeer het opnieuw.",
+      "generic": "Er is iets misgegaan. Probeer het opnieuw."
+    },
+    "login": {
+      "title": "Inloggen",
+      "intro": "Welkom terug.",
+      "submit": "Inloggen",
+      "noAccount": "Nog geen account?",
+      "signupLink": "Maak er een aan"
+    },
+    "signup": {
+      "title": "Maak je account aan",
+      "intro": "Gratis zolang Footnote in de vroege toegangsfase zit.",
+      "submit": "Account aanmaken",
+      "haveAccount": "Heb je al een account?",
+      "loginLink": "Inloggen"
+    },
+    "terms": {
+      "before": "Ik accepteer de",
+      "and": "en het"
+    },
+    "verify": {
+      "title": "Controleer je e-mail",
+      "intro": "We hebben je een link gestuurd om je adres te bevestigen.",
+      "body": "Open de link in die e-mail om de aanmelding af te ronden. Is hij na een paar minuten niet binnen, kijk dan in je spammap."
+    },
+    "forgotPage": {
+      "title": "Stel je wachtwoord opnieuw in",
+      "intro": "Voer je e-mailadres in en we sturen je een link om een nieuw wachtwoord te kiezen.",
+      "submit": "Stuur resetlink",
+      "sent": "Als er een account bestaat voor dat adres, is er een resetlink onderweg.",
+      "noSmtp": "E-mail is voor deze omgeving nog niet ingesteld, dus resetlinks kunnen niet worden verstuurd. Vraag de beheerder je wachtwoord opnieuw in te stellen."
+    },
+    "reset": {
+      "title": "Kies een nieuw wachtwoord",
+      "submit": "Nieuw wachtwoord opslaan",
+      "expired": "Deze resetlink is verlopen of al gebruikt.",
+      "again": "Vraag een nieuwe link aan"
+    },
+    "invite": {
+      "title": "Word lid van een bedrijf",
+      "intro": "Je bent uitgenodigd voor een bedrijf op Footnote.",
+      "accept": "Uitnodiging accepteren",
+      "invalid": "Deze uitnodiging is niet meer geldig. Vraag de afzender om een nieuwe.",
+      "signup": "Maak een account aan om te accepteren"
+    }
+  },
+  "app": {
+    "addBill": "Rekening toevoegen",
+    "company": "Bedrijf",
+    "demoBanner": "Demobedrijf met gegenereerde gegevens. Je wijzigingen blijven privé en worden na 24 uur verwijderd.",
+    "demoVisitor": "Demobezoeker",
+    "sampleBanner": "Sommige cijfers gebruiken SAMPLE-factoren die niet uit een gepubliceerde dataset komen. Gebruik ze niet in een rapport.",
+    "staleBanner_one": "{{count}} resultaat gebruikt een oudere factorversie.",
+    "staleBanner_other": "{{count}} resultaten gebruiken een oudere factorversie.",
+    "staleReview": "Controleren en herberekenen",
+    "readOnly": "Je kunt deze pagina bekijken, maar niets wijzigen. Vraag een eigenaar om bewerkrechten.",
+    "signOut": "Uitloggen",
+    "theme": {
+      "light": "Overschakelen naar licht thema",
+      "dark": "Overschakelen naar donker thema"
+    },
+    "nav": {
+      "label": "App",
+      "dashboard": "Dashboard",
+      "data": "Gegevens",
+      "import": "Importeren",
+      "factors": "Factoren",
+      "targets": "Doelen",
+      "reports": "Rapporten",
+      "settings": "Instellingen"
+    },
+    "palette": {
+      "open": "Zoek of ga naar…",
+      "title": "Opdrachtmenu",
+      "description": "Voeg een record toe of ga naar een pagina",
+      "placeholder": "Typ een categorie of een pagina…",
+      "empty": "Niets gevonden.",
+      "add": "Toevoegen",
+      "addPrefix": "Toevoegen",
+      "goTo": "Ga naar"
+    },
+    "onboarding": {
+      "title": "Stel je bedrijf in",
+      "intro": "Een paar gegevens over het bedrijf en waar het actief is. Je kunt dit allemaal later wijzigen in Instellingen.",
+      "company": "Bedrijf",
+      "name": "Bedrijfsnaam",
+      "country": "Land",
+      "employees": "Medewerkers",
+      "revenue": "Jaaromzet",
+      "revenueHint": "Optioneel. Wordt gebruikt voor emissies per miljoen omzet.",
+      "currency": "Valuta",
+      "reportingYear": "Rapportagejaar",
+      "baseYear": "Basisjaar",
+      "baseYearHint": "Het jaar waarmee je vergelijkt, meestal je eerste volledige jaar aan gegevens.",
+      "sites": "Locaties",
+      "sitesHint": "Elk kantoor, elke fabriek of elk magazijn. Elektriciteit wordt berekend met de netfactor van het land van de locatie.",
+      "siteName": "Naam van locatie {{n}}",
+      "siteCountry": "Land",
+      "addSite": "Locatie toevoegen",
+      "removeSite": "{{name}} verwijderen",
+      "submit": "Bedrijf aanmaken"
+    },
+    "checklist": {
+      "title": "Op weg naar een compleet jaar",
+      "complete": "Elke maand ingevuld (nu {{share}})",
+      "electricity": "Elektriciteit voor elke locatie",
+      "heating": "Brandstoffen voor verwarming",
+      "travel": "Zakelijke reizen",
+      "commuting": "Woon-werkverkeer van medewerkers",
+      "target": "Een reductiedoel"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "intro": "Je voetafdruk voor {{year}}. Elk cijfer opent om te laten zien hoe het is berekend.",
+      "emptyTitle": "Nog geen gegevens",
+      "emptyBody": "Voeg je eerste rekening toe, of importeer een spreadsheet, en het dashboard vult zich.",
+      "totals": "Totalen",
+      "total": "Totale voetafdruk {{year}}",
+      "scope2": "Scope 2-methode",
+      "lastYear": "Vergeleken met {{year}}",
+      "noPrev": "Geen eerder jaar om mee te vergelijken.",
+      "up": "{{pct}} meer dan {{prev}}",
+      "down": "{{pct}} minder dan {{prev}}",
+      "perEmployee": "Per medewerker",
+      "employees": "Medewerkers",
+      "perRevenue": "Per miljoen {{currency}} omzet",
+      "millions": "miljoen {{currency}}",
+      "byScope": "Per scope",
+      "ofTotal": "van het totaal",
+      "monthly": "Maand voor maand",
+      "largest": "Grootste bronnen",
+      "bySite": "Per locatie",
+      "siteTotal": "Totaal locatie",
+      "completeness": "Volledigheid",
+      "completenessIntro": "Welke maanden gegevens hebben per locatie en categorie. {{share}} van de verwachte maanden is ingevuld.",
+      "missing": "Ontbreekt",
+      "quality": "Datakwaliteit",
+      "qualityStatement": "{{measured}} van deze voetafdruk komt uit gemeten gegevens, {{calculated}} uit berekende gegevens en {{estimated}} uit schattingen."
+    },
+    "data": {
+      "title": "Gegevens",
+      "intro": "Elk activiteitenrecord achter je voetafdruk. Filter, open een record om het te wijzigen, of exporteer.",
+      "filters": "Filters",
+      "year": "Jaar",
+      "period": "Periode",
+      "count_one": "{{count}} record",
+      "count_other": "{{count}} records",
+      "filteredByFigure_one": "Het {{count}} record achter een cijfer wordt getoond.",
+      "filteredByFigure_other": "De {{count}} records achter een cijfer worden getoond.",
+      "clearFilter": "Alle records tonen",
+      "stale": "Oudere factor",
+      "exportActivities": "Records exporteren (CSV)",
+      "exportResults": "Resultaten exporteren (CSV)",
+      "emptyTitle": "Nog geen records",
+      "emptyBody": "Voeg een rekening toe of importeer een spreadsheet om te beginnen.",
+      "noMatchTitle": "Geen records gevonden",
+      "noMatchBody": "Wijzig of wis de filters."
+    },
+    "entry": {
+      "newTitle": "Record toevoegen",
+      "editTitle": "Record bewerken",
+      "intro": "Eén rekening, reis of gebruiksperiode. Het voorbeeld toont het resultaat en de factor voordat je opslaat.",
+      "category": "Categorie",
+      "site": "Locatie",
+      "quantity": "Hoeveelheid",
+      "quantityHint": "Zoals vermeld op de rekening of in je administratie.",
+      "unit": "Eenheid",
+      "from": "Van",
+      "to": "Tot",
+      "quality": "Datakwaliteit",
+      "region": "Land waar het plaatsvond",
+      "chooseCountry": "Kies een land",
+      "notes": "Notities",
+      "evidence": "Bewijs",
+      "evidenceHint": "PDF, afbeelding of CSV, tot 10 MB.",
+      "evidenceDemo": "Uploaden is uitgeschakeld in de demo.",
+      "openEvidence": "Bewijs openen",
+      "preview": "Resultaat",
+      "previewEmpty": "Voer een hoeveelheid in om het resultaat te zien.",
+      "noFactor": "Geen factor in de bibliotheek past bij deze categorie, eenheid en dit land.",
+      "noSites": "Voeg eerst een locatie toe in Instellingen.",
+      "notFound": "Dit record bestaat niet of je kunt het niet zien.",
+      "saved": "Record opgeslagen",
+      "updated": "Record bijgewerkt",
+      "deleted": "Record verwijderd",
+      "deleteTitle": "{{name}} verwijderen?",
+      "deleteBody": "Het record en de bijbehorende resultaten worden uit de voetafdruk gehaald. De audittrail bewaart een kopie van wat is verwijderd.",
+      "deleteConfirm": "{{name}} verwijderen"
+    },
+    "audit": {
+      "title": "Geschiedenis",
+      "empty": "Nog geen wijzigingen vastgelegd.",
+      "insert": "Aangemaakt",
+      "update": "Gewijzigd",
+      "delete": "Verwijderd",
+      "by": "door {{id}}",
+      "system": "het systeem"
+    },
+    "import": {
+      "title": "Spreadsheet importeren",
+      "intro": "Upload een CSV-bestand, koppel de kolommen, controleer het voorbeeld en importeer dan. Er wordt niets opgeslagen tot de laatste stap.",
+      "template": "Sjabloon downloaden",
+      "step1": "1. Kies een bestand",
+      "step1Hint": "Eén rij per record. Gebruik je locatienamen precies zoals in Instellingen: {{sites}}.",
+      "file": "CSV-bestand",
+      "fileError": "Het bestand kon niet worden gelezen. Sla het op als CSV (UTF-8) en probeer het opnieuw.",
+      "empty": "Het bestand bevat geen gegevensrijen.",
+      "step2": "2. Koppel de kolommen",
+      "step2Hint": "{{file}}: {{count}} rijen. Kies de kolom die elk veld bevat.",
+      "notInFile": "Niet in het bestand",
+      "mapRequired": "Koppel alle verplichte velden om door te gaan.",
+      "decimal": "Decimaalteken",
+      "decimalAuto": "Detecteren",
+      "decimalComma": "Komma (1.234,5)",
+      "decimalPoint": "Punt (1,234.5)",
+      "step3": "3. Controleren en importeren",
+      "ready_one": "{{count}} rij klaar om te importeren",
+      "ready_other": "{{count}} rijen klaar om te importeren",
+      "errors_one": "{{count}} rij heeft problemen",
+      "errors_other": "{{count}} rijen hebben problemen",
+      "duplicates_one": "{{count}} duplicaat wordt overgeslagen",
+      "duplicates_other": "{{count}} duplicaten worden overgeslagen",
+      "errorTable": "Rijen met problemen",
+      "duplicateLines": "Duplicaten",
+      "line": "Regel",
+      "problem": "Probleem",
+      "submit_one": "{{count}} rij importeren",
+      "submit_other": "{{count}} rijen importeren",
+      "done": "{{imported}} records geïmporteerd, {{skipped}} overgeslagen.",
+      "doneToast_one": "{{count}} record geïmporteerd",
+      "doneToast_other": "{{count}} records geïmporteerd",
+      "seeData": "Bekijk de gegevens",
+      "fields": {
+        "site": "Locatie",
+        "category": "Categorie",
+        "quantity": "Hoeveelheid",
+        "unit": "Eenheid",
+        "period_start": "Begin periode",
+        "period_end": "Einde periode",
+        "quality": "Datakwaliteit",
+        "region": "Land",
+        "notes": "Notities"
+      },
+      "problems": {
+        "site": "Onbekende locatie.",
+        "site_id": "Onbekende locatie.",
+        "category": "Onbekende categorie.",
+        "quantity": "Hoeveelheid is geen getal van nul of meer.",
+        "unit": "Eenheid past niet bij de categorie.",
+        "period_start": "Begindatum is geen datum.",
+        "period_end": "Einddatum ontbreekt of ligt voor het begin.",
+        "quality": "Kwaliteit moet gemeten, berekend of geschat zijn.",
+        "region": "Landcode ontbreekt of is onbekend.",
+        "notes": "Notities zijn te lang.",
+        "factor": "Geen factor past bij deze rij."
+      },
+      "dup": {
+        "file": "Herhaalt een eerdere regel in dit bestand",
+        "existing": "Al geïmporteerd"
+      }
+    },
+    "factors": {
+      "title": "Emissiefactoren",
+      "intro": "Elke factor met bron, jaar, licentie en versie. Factoren worden nooit ter plekke aangepast: een wijziging maakt een nieuwe versie, en resultaten die de oude gebruikten, worden gemarkeerd.",
+      "count_one": "{{count}} factor",
+      "count_other": "{{count}} factoren",
+      "allVersions": "Oudere versies tonen",
+      "inUse": "In gebruik",
+      "none": "Geen factoren gevonden.",
+      "open": "Openen",
+      "yours": "Jouw bedrijf",
+      "companyOwn": "Bedrijfseigen factor",
+      "region": "Regio",
+      "year": "Jaar",
+      "method": "Methode",
+      "methodHint": "Marktgebaseerd is voor een factor van je elektriciteitsleverancier.",
+      "valueShort": "kg CO₂e per eenheid",
+      "value": "kg CO₂e per {{unit}}",
+      "versionShort": "Versie",
+      "versions": "Versies",
+      "source": "Bron",
+      "sourceHint": "Naam van het document of de dataset waaruit de waarde komt.",
+      "sourceRequired": "Elke factor heeft een bron nodig.",
+      "url": "Bronlink",
+      "licence": "Licentie",
+      "ref": "Verwijzing in de bron",
+      "retrieved": "Opgehaald",
+      "addOverride": "Bedrijfsfactor toevoegen",
+      "overrideIntro": "Gebruik een factor van je eigen leverancier of een betere bron. Deze geldt alleen voor jouw bedrijf en behoudt zijn bron.",
+      "newVersion": "Nieuwe versie",
+      "newVersionHint": "Opslaan maakt een nieuwe versie. De oude blijft bestaan, en resultaten die hem gebruikten worden gemarkeerd voor herberekening.",
+      "saveOverride": "Factor opslaan",
+      "saveVersion": "Nieuwe versie opslaan",
+      "saved": "Factor opgeslagen"
+    },
+    "recalc": {
+      "title": "Herberekenen",
+      "intro": "Deze resultaten gebruiken een factor die nu een nieuwere versie heeft. Bekijk het verschil en pas het dan toe.",
+      "emptyTitle": "Alles is up-to-date",
+      "emptyBody": "Geen enkel resultaat gebruikt een oudere factorversie.",
+      "factor": "Factor",
+      "before": "Voor",
+      "after": "Na",
+      "summary": "{{count}} resultaten: nu {{before}} t CO₂e, na herberekening {{after}} t CO₂e.",
+      "apply_one": "{{count}} resultaat herberekenen",
+      "apply_other": "{{count}} resultaten herberekenen",
+      "applied_one": "{{count}} resultaat herberekend",
+      "applied_other": "{{count}} resultaten herberekend",
+      "snapshots": "Rapporten die je al hebt gedeeld, behouden hun bevroren cijfers."
+    },
+    "targets": {
+      "title": "Doelen",
+      "intro": "Een reductiedoel met een lineair pad vanaf het basisjaar, en het plan om het te halen.",
+      "target": "Doel",
+      "baseYear": "Basisjaar",
+      "targetYear": "Doeljaar",
+      "reduction": "Reductie",
+      "scopes": "Betrokken scopes",
+      "scopes12": "Scope 1 en 2",
+      "scopes123": "Scope 1, 2 en 3",
+      "set": "Doel instellen",
+      "update": "Doel bijwerken",
+      "saved": "Doel opgeslagen",
+      "invalid": "Voer een reductie tussen 0 en 100 % in en een doeljaar na het basisjaar.",
+      "ownerOnly": "Nog geen doel ingesteld. Alleen een eigenaar kan er een instellen.",
+      "statement": "Verlaag de emissies van {{scopes}} met {{pct}} van {{base}} tot {{year}}.",
+      "onTrack": "Op schema in {{year}}.",
+      "offTrack": "Boven het pad in {{year}}.",
+      "noData": "Voeg gegevens toe voor een jaar na het basisjaar om de voortgang te zien.",
+      "disclaimer": "Een rechte lijn tussen het basisjaar en het doel. Dit is door geen enkele externe partij gevalideerd.",
+      "chart": "Pad naar het doel"
+    },
+    "plan": {
+      "title": "Reductieplan",
+      "summary": "Van de openstaande acties wordt verwacht dat ze {{saving}} t CO₂e per jaar besparen.",
+      "add": "Actie toevoegen",
+      "action": "Actie",
+      "saving": "Verwachte besparing",
+      "cost": "Kosten ({{currency}})",
+      "costShort": "Kosten",
+      "owner": "Eigenaar",
+      "due": "Deadline",
+      "status": "Status",
+      "statusFor": "Status van {{title}}",
+      "statuses": {
+        "planned": "Gepland",
+        "in_progress": "Bezig",
+        "done": "Klaar"
+      },
+      "remove": "{{title}} verwijderen",
+      "removed": "{{title}} verwijderd",
+      "emptyTitle": "Nog geen acties",
+      "emptyBody": "Noteer wat je gaat veranderen, zoals een overstap naar een andere leverancier of een reisbeleid, met de besparing die je verwacht."
+    },
+    "reports": {
+      "title": "Rapporten",
+      "intro": "Kies een jaar, een taal en de onderdelen. Print het, of deel een bevroren kopie via een link.",
+      "print": "Printen of opslaan als PDF",
+      "year": "Jaar",
+      "language": "Rapporttaal",
+      "languageHint": "Los van de taal waarin je de app gebruikt.",
+      "sections": "Onderdelen",
+      "section": {
+        "summary": "Samenvatting",
+        "scopes": "Scopes en categorieën",
+        "sites": "Locaties",
+        "trend": "Maandelijkse trend",
+        "target": "Doel",
+        "plan": "Reductieplan",
+        "methodology": "Methodiek"
+      },
+      "previewNote": "Voorbeeld. Voetnoten en bronnen zijn altijd inbegrepen.",
+      "emptyTitle": "Nog niets om te rapporteren",
+      "emptyBody": "Voeg eerst gegevens toe; het rapport wordt daaruit opgebouwd.",
+      "links": "Deellinks",
+      "linksIntro": "Een deellink toont een bevroren kopie van het rapport zoals het nu is. Latere wijzigingen hebben er geen invloed op. Links verlopen, en je kunt ze op elk moment intrekken.",
+      "expires": "Verloopt na",
+      "days_one": "{{count}} dag",
+      "days_other": "{{count}} dagen",
+      "share": "Deellink maken",
+      "copied": "Link gekopieerd",
+      "copy": "Link kopiëren",
+      "revoke": "Intrekken",
+      "revoked": "Link ingetrokken",
+      "created": "Gemaakt",
+      "expiresOn": "Verloopt",
+      "status": "Status",
+      "statuses": {
+        "active": "Actief",
+        "expired": "Verlopen",
+        "revoked": "Ingetrokken"
+      },
+      "linkActions": "Acties"
+    },
+    "settings": {
+      "title": "Instellingen",
+      "company": "Bedrijf",
+      "sites": "Locaties",
+      "team": "Team",
+      "account": "Account",
+      "ownerOnly": "Alleen een eigenaar kan bedrijfsgegevens wijzigen.",
+      "site": "Locatie",
+      "records": "Records",
+      "addSite": "Locatie toevoegen",
+      "removeSite": "{{name}} verwijderen",
+      "removeSiteBody_one": "Hiermee wordt ook het {{count}} record van de locatie en de bijbehorende resultaten verwijderd. De audittrail bewaart een kopie.",
+      "removeSiteBody_other": "Hiermee worden ook de {{count}} records van de locatie en de bijbehorende resultaten verwijderd. De audittrail bewaart een kopie.",
+      "siteRemoved": "{{name}} verwijderd",
+      "member": "Lid",
+      "you": "jij",
+      "role": "Rol",
+      "roleFor": "Rol van {{name}}",
+      "roles": {
+        "viewer": "Lezer",
+        "editor": "Bewerker",
+        "owner": "Eigenaar"
+      },
+      "rolesHelp": "Lezers kunnen alles zien. Bewerkers kunnen ook records toevoegen en wijzigen, het gebruik van factoren en het plan aanpassen. Eigenaren kunnen ook het bedrijf, de locaties, het team, het doel en deellinks wijzigen.",
+      "removeMember": "{{name}} verwijderen",
+      "removeMemberBody": "Diegene verliest meteen de toegang tot dit bedrijf. Eerdere wijzigingen blijven in de audittrail staan.",
+      "invites": "Uitnodigingen",
+      "invitesHelp": "Maak een uitnodigingslink en verstuur die zelf. Elke link werkt één keer en verloopt na 14 dagen.",
+      "inviteEmail": "E-mail (optioneel, ter referentie)",
+      "createInvite": "Uitnodigingslink maken",
+      "anyone": "Iedereen met de link",
+      "expires": "verloopt op {{date}}",
+      "demoVisitor": "Demobezoeker",
+      "profile": "Profiel",
+      "theme": "Thema",
+      "themes": {
+        "system": "Volg mijn apparaat",
+        "light": "Licht",
+        "dark": "Donker"
+      },
+      "themeNote": "Wordt alleen onthouden tussen bezoeken als je voorkeursopslag toestaat in Cookie-instellingen.",
+      "export": "Mijn gegevens exporteren",
+      "exportHelp": "Download je account en alle bedrijven waartoe je behoort als één JSON-bestand.",
+      "exportButton": "JSON downloaden",
+      "delete": "Account verwijderen",
+      "deleteHelp": "Verwijdert je account. Bedrijven waarvan jij de enige eigenaar bent, worden met alle gegevens en bestanden verwijderd. Dit kan niet ongedaan worden gemaakt.",
+      "deleteButton": "Mijn account verwijderen",
+      "deleteTitle": "Je account verwijderen?",
+      "deleteBody": "Je account, en elk bedrijf waarvan jij de enige eigenaar bent, wordt definitief verwijderd, inclusief records, rapporten, deellinks en bewijsbestanden. Dit kan niet ongedaan worden gemaakt.",
+      "deleteType": "Typ {{word}} om te bevestigen",
+      "deleteWord": "VERWIJDER",
+      "deleteConfirm": "Definitief verwijderen",
+      "deleted": "Je account is verwijderd."
+    }
+  },
+  "categories": {
+    "natural_gas": "Aardgas",
+    "heating_oil": "Stookolie",
+    "lpg": "LPG",
+    "fleet_diesel": "Bedrijfsvoertuigen (diesel)",
+    "fleet_petrol": "Bedrijfsvoertuigen (benzine)",
+    "electricity": "Elektriciteit",
+    "district_heating": "Stadsverwarming",
+    "air_domestic": "Vluchten (binnenland)",
+    "air_short_haul": "Vluchten (korte afstand)",
+    "air_long_haul": "Vluchten (lange afstand)",
+    "rail": "Trein (nationaal)",
+    "rail_international": "Trein (internationaal)",
+    "car_travel": "Zakelijke reizen met de auto",
+    "hotel_nights": "Hotelnachten",
+    "commute_car": "Woon-werkverkeer met de auto",
+    "commute_bus": "Woon-werkverkeer met de bus",
+    "commute_rail": "Woon-werkverkeer met de trein"
+  },
+  "units": {
+    "kWh": "kWh",
+    "MWh": "MWh",
+    "GJ": "GJ",
+    "m3": "m³",
+    "litres": "liter",
+    "kg": "kg",
+    "tonnes": "ton",
+    "pkm": "passagierskilometer",
+    "pmiles": "passagiersmijl",
+    "km": "km",
+    "miles": "mijl",
+    "room-nights": "kamernachten",
+    "kgCO2e": "kg CO₂e",
+    "tCO2e": "t CO₂e",
+    "tCO2ePerYear": "t CO₂e per jaar",
+    "kgPer": "kg CO₂e per {{unit}}"
+  },
+  "scopes": {
+    "1": "Scope 1",
+    "2": "Scope 2",
+    "3": "Scope 3",
+    "desc1": "Brandstoffen die ter plaatse en in bedrijfsvoertuigen worden verbrand",
+    "desc2": "Ingekochte elektriciteit en warmte",
+    "desc3": "Zakelijke reizen, hotelnachten en woon-werkverkeer"
+  },
+  "methods": {
+    "location": "Locatiegebaseerd",
+    "market": "Marktgebaseerd"
+  },
+  "quality": {
+    "measured": "Gemeten",
+    "calculated": "Berekend",
+    "estimated": "Geschat",
+    "hint": {
+      "measured": "Afgelezen van een meter, rekening of ticket.",
+      "calculated": "Afgeleid uit andere cijfers, zoals een afstand uit adressen.",
+      "estimated": "Een beredeneerde schatting, bijvoorbeeld op basis van vorig jaar of een vergelijkbare locatie."
+    }
+  },
+  "notes": {
+    "region_fallback": "Geen factor voor dit land in de bibliotheek, dus de Britse factor is gebruikt.",
+    "market_fallback": "Geen leveranciersfactor ingevoerd, dus voor het marktgebaseerde cijfer is het netgemiddelde gebruikt."
+  },
+  "cited": {
+    "open": "Toon hoe dit getal is berekend",
+    "working": "Berekening",
+    "factor": "Factor openen",
+    "version": "v{{v}}",
+    "records_one": "{{count}} record",
+    "records_other": "{{count}} records",
+    "seeRecords": "Bekijk de records",
+    "more_one": "en nog {{count}} factor",
+    "more_other": "en nog {{count}} factoren",
+    "sample": "SAMPLE-factor, niet uit een gepubliceerde dataset",
+    "noData": "Geen gegevens"
+  },
+  "charts": {
+    "viewTable": "Bekijk als tabel",
+    "viewChart": "Bekijk als grafiek",
+    "month": "Maand",
+    "year": "Jaar",
+    "monthlySummary": "De hoogste maand was {{month}} met {{value}} t CO₂e.",
+    "largestSummary": "De grootste bron is {{category}}, {{share}} van het totaal.",
+    "targetPath": "Doelpad",
+    "actual": "Werkelijk",
+    "projected": "Met geplande acties",
+    "targetSummary": "Van {{base}} t CO₂e in het basisjaar naar {{target}} t CO₂e in {{year}}. Met de geplande acties: {{projected}} t CO₂e."
+  },
+  "validation": {
+    "required": "Dit veld is verplicht.",
+    "number": "Voer een getal in.",
+    "quantity": "Voer een hoeveelheid van nul of meer in.",
+    "period": "De einddatum moet op of na de begindatum liggen.",
+    "region": "Kies het land waar dit plaatsvond.",
+    "evidence": "Gebruik een PDF-, afbeeldings- of CSV-bestand tot 10 MB."
+  },
+  "report": {
+    "title": "CO₂-voetafdruk {{year}}",
+    "generated": "Gegenereerd op {{date}}",
+    "demo": "Demobedrijf met gegenereerde gegevens. Niet de voetafdruk van een echt bedrijf.",
+    "sample": "Dit rapport bevat SAMPLE-factoren die niet uit een gepubliceerde dataset komen. Vertrouw er niet op.",
+    "summary": "Samenvatting",
+    "summaryText": "In {{year}} stootte het bedrijf {{location}} uit (locatiegebaseerd). Met de marktgebaseerde methode voor elektriciteit is het totaal {{market}}.",
+    "up": "Dat is {{pct}} meer dan in {{year}}.",
+    "down": "Dat is {{pct}} minder dan in {{year}}.",
+    "perEmployee": "Per medewerker",
+    "perRevenue": "Per miljoen {{currency}} omzet",
+    "completeness": "Maanden met gegevens",
+    "scopes": "Scopes en categorieën",
+    "scope": "Scope",
+    "share": "Aandeel",
+    "byCategory": "Per categorie",
+    "category": "Categorie",
+    "sites": "Locaties",
+    "site": "Locatie",
+    "country": "Land",
+    "trend": "Maandelijkse trend",
+    "month": "Maand",
+    "trendSummary": "Maandelijkse emissies gestapeld per scope. De hoogste maand was {{month}} met {{max}} t CO₂e.",
+    "target": "Doel",
+    "targetText": "Het bedrijf wil de emissies in scope {{scopes}} met {{pct}} verlagen van {{base}} tot {{year}}: van {{baseKg}} naar {{targetKg}}.",
+    "onTrack": "In {{year}} bedroegen de emissies {{kg}}, op of onder het lineaire pad van {{path}}.",
+    "offTrack": "In {{year}} bedroegen de emissies {{kg}}, boven het lineaire pad van {{path}}.",
+    "targetNote": "Het pad is een rechte lijn tussen het basisjaar en het doeljaar. Het is door geen enkele externe partij gevalideerd.",
+    "plan": "Reductieplan",
+    "action": "Actie",
+    "saving": "Verwachte besparing per jaar",
+    "status": "Status",
+    "methodology": "Methodiek",
+    "method": {
+      "boundary": "Dit rapport volgt de scopestructuur van het GHG Protocol. Scope 1 omvat brandstoffen die ter plaatse en in bedrijfsvoertuigen worden verbrand. Scope 2 omvat ingekochte elektriciteit en stadsverwarming. Scope 3 omvat zakelijke reizen, hotelnachten en woon-werkverkeer van medewerkers; andere Scope 3-categorieën zijn niet meegenomen.",
+      "scope2": "Scope 2 wordt op twee manieren gerapporteerd. Locatiegebaseerde cijfers gebruiken de gemiddelde netfactor van het land waar de elektriciteit is gebruikt. Marktgebaseerde cijfers gebruiken de leveranciersfactor van het bedrijf als die is ingevoerd, en anders het netgemiddelde, zoals vermeld in de voetnoten.",
+      "allocation": "Records die meerdere maanden beslaan, worden naar rato van het aantal dagen over die maanden verdeeld. Resultaten worden onafgerond opgeslagen en alleen voor weergave afgerond, dus totalen kunnen afwijken van de som van afgeronde rijen.",
+      "quality": "Van het locatiegebaseerde totaal komt {{measured}} uit gemeten gegevens, {{calculated}} uit berekende gegevens en {{estimated}} uit schattingen.",
+      "factors": "Elektriciteitsfactoren voor EU-landen, Noorwegen, Zwitserland en IJsland komen uit de jaarlijkse elektriciteitsdata van Ember (emissie-intensiteit van opwekking over de hele levenscyclus). Andere factoren, en elektriciteit in het Verenigd Koninkrijk, komen uit de UK Government GHG Conversion Factors for Company Reporting. Elke voetnoot noemt de factor, de versie en de bron."
+    },
+    "footnotes": "Voetnoten",
+    "seeNotes": "Zie voetnoten {{notes}}",
+    "sourceLine": "Bron: {{source}}, factorversie {{version}}.",
+    "licence": "Licentie: {{licence}}.",
+    "sampleFactor": "SAMPLE-factor, niet uit een gepubliceerde dataset.",
+    "sources": "Bronnen",
+    "footer": "Gemaakt met Footnote. Dit rapport is een bevroren kopie van {{date}}; latere wijzigingen in de gegevens veranderen het niet."
+  },
+  "shared": {
+    "title": "Gedeeld rapport",
+    "invalidTitle": "Deze link is niet meer geldig",
+    "invalidBody": "De link is verlopen of ingetrokken door het bedrijf dat hem deelde. Vraag om een nieuwe.",
+    "home": "Naar Footnote",
+    "frozen": "Een bevroren kopie, alleen-lezen gedeeld. Ze verandert niet wanneer de gegevens van het bedrijf veranderen."
+  }
+}
